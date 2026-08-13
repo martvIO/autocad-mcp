@@ -491,6 +491,27 @@ class FileIPCBackend(AutoCADBackend):
 
     # --- View ---
 
+    # --- MapPit survey points (requires MapPit ARX + tr_cli library) ---
+
+    async def mappit_point_info(self, name) -> CommandResult:
+        return await self._dispatch("mappit-point-info", {"name": name})
+
+    async def mappit_set_point_code(self, name, code) -> CommandResult:
+        return await self._dispatch("mappit-set-point-code", {"name": name, "code": int(code)})
+
+    async def mappit_set_point_mark(self, name, value=None, value_bytes=None, show=None) -> CommandResult:
+        params = {"name": name}
+        if value is not None:
+            params["value"] = value
+        if value_bytes is not None:
+            params["value_bytes"] = value_bytes
+        if show is not None:
+            params["show"] = int(show)
+        return await self._dispatch("mappit-set-point-mark", params)
+
+    async def mappit_match_point(self, name, template) -> CommandResult:
+        return await self._dispatch("mappit-match-point", {"name": name, "template": template})
+
     async def zoom_extents(self) -> CommandResult:
         return await self._dispatch("zoom-extents", {})
 

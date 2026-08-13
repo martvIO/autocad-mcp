@@ -411,6 +411,65 @@ async def pid(
 
 
 # ==========================================================================
+# 6b. mappit — MapPit 2025 survey point operations (File IPC only)
+# ==========================================================================
+
+
+@mcp.tool(annotations={"title": "MapPit Survey Point Operations", "readOnlyHint": False})
+@_safe("mappit")
+async def mappit(
+    operation: str,
+    data: dict | None = None,
+    include_screenshot: bool = False,
+) -> ToolResult:
+    """MapPit 2025 survey point operations (requires the MapPit ARX loaded
+    in AutoCAD; File IPC backend only).
+
+    A MapPit point is a block INSERT carrying PIT_PNT xdata; its code is the
+    xdata (group 1070), its block/layer are derived from the code table, and
+    its MARK attribute holds a per-code Hebrew label whose visibility is the
+    ATTRIB invisible flag.
+
+    Operations:
+      point_info      — data: {name}. Read-only report: block, layer, code,
+                        mapping string, MARK bytes/visibility, attributes.
+      set_point_code  — data: {name, code}. Recode a point: retargets the
+                        block, rewrites xdata code + attribute mapping.
+      set_point_mark  — data: {name, value_bytes?, value?, show?}.
+                        value_bytes: comma-separated decimal byte codes, e.g.
+                        "234,229,235" — REQUIRED for Hebrew (raw Hebrew text
+                        does not survive the transport). value: ASCII only.
+                        show: 1 = show the MARK, 0 = hide; omit to leave.
+      match_point     — data: {name, template}. Make point `name` match point
+                        `template`: code, block, layer, attribute mapping,
+                        MARK value (byte-for-byte) and MARK visibility.
+
+    Results are single-line strings starting "OK"/"ERROR:"; Hebrew values are
+    reported as byte lists like (234 229 235), never as raw text.
+    """
+    data = data or {}
+    backend = await get_backend()
+
+    if operation == "point_info":
+        result = await backend.mappit_point_info(data["name"])
+    elif operation == "set_point_code":
+        result = await backend.mappit_set_point_code(data["name"], int(data["code"]))
+    elif operation == "set_point_mark":
+        result = await backend.mappit_set_point_mark(
+            data["name"],
+            data.get("value"),
+            data.get("value_bytes"),
+            data.get("show"),
+        )
+    elif operation == "match_point":
+        result = await backend.mappit_match_point(data["name"], data["template"])
+    else:
+        return _json({"error": f"Unknown mappit operation: {operation}"})
+
+    return await add_screenshot_if_available(result, include_screenshot)
+
+
+# ==========================================================================
 # 7. view — Viewport and screenshot
 # ==========================================================================
 

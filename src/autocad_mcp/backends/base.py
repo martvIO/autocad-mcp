@@ -269,6 +269,20 @@ class AutoCADBackend(ABC):
     async def pid_insert_tank(self, x: float, y: float, tank_type: str, scale: float = 1.0, attributes: dict[str, str] | None = None) -> CommandResult:
         return CommandResult(ok=False, error="Not supported on this backend")
 
+    # --- MapPit survey points (File IPC + MapPit ARX only) ---
+
+    async def mappit_point_info(self, name: str) -> CommandResult:
+        return CommandResult(ok=False, error="Not supported on this backend")
+
+    async def mappit_set_point_code(self, name: str, code: int) -> CommandResult:
+        return CommandResult(ok=False, error="Not supported on this backend")
+
+    async def mappit_set_point_mark(self, name: str, value: str | None = None, value_bytes: str | None = None, show: int | None = None) -> CommandResult:
+        return CommandResult(ok=False, error="Not supported on this backend")
+
+    async def mappit_match_point(self, name: str, template: str) -> CommandResult:
+        return CommandResult(ok=False, error="Not supported on this backend")
+
     # --- View ---
 
     async def zoom_extents(self) -> CommandResult:

@@ -416,10 +416,93 @@
     ((= cmd-name "pid-list-symbols")
      (mcp-cmd-pid-list-symbols params-json))
 
+    ;; --- MapPit survey points (tr_cli library) ---
+    ((= cmd-name "mappit-point-info")
+     (mcp-cmd-mappit-point-info params-json))
+
+    ((= cmd-name "mappit-set-point-code")
+     (mcp-cmd-mappit-set-point-code params-json))
+
+    ((= cmd-name "mappit-set-point-mark")
+     (mcp-cmd-mappit-set-point-mark params-json))
+
+    ((= cmd-name "mappit-match-point")
+     (mcp-cmd-mappit-match-point params-json))
+
     ;; --- Unknown ---
     (t (cons nil (strcat "Unknown command: " cmd-name)))
   )
 )
+
+;; -----------------------------------------------------------------------
+;; MapPit survey point commands
+;; -----------------------------------------------------------------------
+;; Thin adapters over the dialog-free MapPit layer in
+;; C:\MapPit2025\CustomScripts\ (tr_cli_core.lsp + tr_cli_layers.lsp).
+;; Normally those are auto-loaded per-document by C:\MapPit2025\USR\acaddoc.lsp;
+;; the lazy load below covers sessions opened before that hook existed.
+;; The tr-cli-* functions return single-line 7-bit ASCII strings ("OK ..." /
+;; "ERROR: ..."), so mcp-escape-string's quote-and-backslash escaping is
+;; sufficient; Hebrew values travel as byte lists, never raw text.
+
+(defun mcp-mappit-ensure ()
+  (if (not mpc:with-guard)
+    (vl-catch-all-apply 'load (list "C:/MapPit2025/CustomScripts/tr_cli_core.lsp")))
+  (if (not tr-cli-match-point)
+    (vl-catch-all-apply 'load (list "C:/MapPit2025/CustomScripts/tr_cli_layers.lsp")))
+  (and mpc:with-guard tr-cli-point-info tr-cli-set-point-code
+       tr-cli-set-point-mark tr-cli-match-point))
+
+;; Wrap a tr-cli result string: "ERROR:"-prefixed -> IPC error, else payload.
+(defun mcp-mappit-wrap (r)
+  (cond
+    ((/= (type r) 'STR)
+     (cons nil (strcat "MapPit call returned a non-string: " (vl-princ-to-string r))))
+    ((= (substr r 1 6) "ERROR:")
+     (cons nil r))
+    (t (cons T (strcat "\"" (mcp-escape-string r) "\"")))))
+
+(defun mcp-cmd-mappit-point-info (params / name)
+  (setq name (mcp-json-get-string params "name"))
+  (cond
+    ((not name) (cons nil "name parameter required"))
+    ((not (mcp-mappit-ensure)) (cons nil "MapPit tr_cli library not available (load C:/MapPit2025/CustomScripts/tr_cli_core.lsp + tr_cli_layers.lsp)"))
+    (t (mcp-mappit-wrap (tr-cli-point-info name)))))
+
+(defun mcp-cmd-mappit-set-point-code (params / name code)
+  (setq name (mcp-json-get-string params "name")
+        code (mcp-json-get-number params "code"))
+  (cond
+    ((not name) (cons nil "name parameter required"))
+    ((not code) (cons nil "code parameter required"))
+    ((not (mcp-mappit-ensure)) (cons nil "MapPit tr_cli library not available"))
+    (t (mcp-mappit-wrap (tr-cli-set-point-code name (fix code))))))
+
+(defun mcp-cmd-mappit-set-point-mark (params / name val vb show lst)
+  (setq name (mcp-json-get-string params "name")
+        val  (mcp-json-get-string params "value")
+        vb   (mcp-json-get-string params "value_bytes")
+        show (mcp-json-get-number params "show"))
+  (cond
+    ((not name) (cons nil "name parameter required"))
+    ((not (mcp-mappit-ensure)) (cons nil "MapPit tr_cli library not available"))
+    (t
+     ;; value_bytes: "234,229,235" -> byte-code list; wins over value, which
+     ;; is for ASCII only (Hebrew cannot cross the JSON transport as text).
+     (if vb (setq lst (mapcar 'atoi (mcp-split-string vb ","))))
+     (mcp-mappit-wrap
+       (tr-cli-set-point-mark name
+                              (cond (lst) (val) (t nil))
+                              (if show (fix show) nil))))))
+
+(defun mcp-cmd-mappit-match-point (params / name tpl)
+  (setq name (mcp-json-get-string params "name")
+        tpl  (mcp-json-get-string params "template"))
+  (cond
+    ((not name) (cons nil "name parameter required"))
+    ((not tpl) (cons nil "template parameter required"))
+    ((not (mcp-mappit-ensure)) (cons nil "MapPit tr_cli library not available"))
+    (t (mcp-mappit-wrap (tr-cli-match-point name tpl)))))
 
 ;; -----------------------------------------------------------------------
 ;; Command implementations
