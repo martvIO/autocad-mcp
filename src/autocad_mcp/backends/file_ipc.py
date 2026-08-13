@@ -32,19 +32,27 @@ STALE_THRESHOLD = 60.0  # clean up files older than this
 
 
 def find_autocad_window() -> int | None:
-    """Find the AutoCAD LT window handle by checking window titles."""
+    """Find the AutoCAD window handle by checking window titles.
+
+    When several AutoCAD releases run side by side, EnumWindows order is
+    Z-order dependent and the pick is non-deterministic. Set
+    AUTOCAD_MCP_WINDOW_MATCH to a case-insensitive substring of the title
+    (e.g. "autocad 2014") to pin the server to one release.
+    """
     if sys.platform != "win32":
         return None
     try:
         import win32gui
 
+        match = os.environ.get("AUTOCAD_MCP_WINDOW_MATCH", "").strip().lower()
         windows: list[int] = []
 
         def callback(hwnd, result):
             if win32gui.IsWindowVisible(hwnd):
                 text = win32gui.GetWindowText(hwnd).lower()
                 if "autocad" in text and ("drawing" in text or ".dwg" in text):
-                    result.append(hwnd)
+                    if not match or match in text:
+                        result.append(hwnd)
             return True
 
         win32gui.EnumWindows(callback, windows)
