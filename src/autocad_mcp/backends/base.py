@@ -283,6 +283,23 @@ class AutoCADBackend(ABC):
     async def mappit_match_point(self, name: str, template: str) -> CommandResult:
         return CommandResult(ok=False, error="Not supported on this backend")
 
+    # --- MapPit command layer (File IPC + MapPit ARX only) ---
+
+    async def trcli_run(self, name: str, args: list | None = None) -> CommandResult:
+        return CommandResult(ok=False, error="Not supported on this backend")
+
+    async def trcli_command(self, tokens: list) -> CommandResult:
+        return CommandResult(ok=False, error="Not supported on this backend")
+
+    async def trcli_with_inputs(self, name: str, answers: list) -> CommandResult:
+        return CommandResult(ok=False, error="Not supported on this backend")
+
+    async def trcli_with_file(self, name: str, paths) -> CommandResult:
+        return CommandResult(ok=False, error="Not supported on this backend")
+
+    async def trcli_apply_template(self, args: list) -> CommandResult:
+        return CommandResult(ok=False, error="Not supported on this backend")
+
     # --- View ---
 
     async def zoom_extents(self) -> CommandResult:

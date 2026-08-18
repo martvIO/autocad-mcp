@@ -624,6 +624,78 @@
                         " vis=" (if (= 0 (logand fl 1)) "yes" "no")))))))))))
 
 ;;; --------------------------------------------------------------------------
+;;; PUBLIC: apply a learned template to a point
+;;; --------------------------------------------------------------------------
+;;; Same operation as tr-cli-match-point, except the template comes from the
+;;; knowledge base instead of a sibling point in this drawing. That is the
+;;; whole point of learning from old drawings: "turn point 1 into a כוך" works
+;;; even in a drawing that contains no כוך to copy from.
+;;;
+;;;   name      the point's NAME attribute
+;;;   code      target point code (int)
+;;;   mapstr    xdata 1000 mapping string, or nil to derive/keep
+;;;   markbytes list of byte codes for the MARK value, or nil to leave it
+;;;   markvis   T show / 0 hide / nil leave
+;;;
+;;; The block and layer are NOT passed in: they are looked up from the code
+;;; table by mpc:code-info, so a stale KB can never point a code at the wrong
+;;; block. The KB supplies the things the INI does not know -- the exact
+;;; mapping string and the MARK as this office really writes it.
+
+(defun tr-cli-apply-template (name code mapstr markbytes markvis / bad info)
+  (setq bad (cond ((mpc:arx-check))
+                  ((mpc:need-str name "point name"))
+                  ((mpc:recode-check code))))
+  (if bad
+    bad
+    (progn
+      (setq info (mpc:code-info code))
+      (mpc:with-guard
+        (function
+          (lambda ( / found en cnt oldblk oldcode rc mtag fl val)
+            (setq found (mpc:find-point name)
+                  en    (car found)
+                  cnt   (cdr found))
+            (cond
+              ((not en)
+               (strcat "ERROR: point " (mpc:safe name) " not found among "
+                       (mpc:num (sslength (mpc:point-ss))) " MapPit points"))
+              ((> cnt 1)
+               (strcat "ERROR: " (mpc:num cnt) " points are named " (mpc:safe name)
+                       "; refusing to guess which one to change"))
+              (t
+               (setq oldblk  (cdr (assoc 2 (entget en)))
+                     oldcode (cond ((mpc:xd-code en)) ((mpc:block-code oldblk)) (0)))
+               (setq rc (mpc:recode-core en code info)
+                     en (car rc))
+               ;; The KB's mapping wins when supplied -- it was observed on a
+               ;; real point of this code rather than derived.
+               (if (and mapstr (= (type mapstr) 'STR) (/= mapstr ""))
+                 (mpc:xd-put en (list (cons 1000 mapstr))))
+               (setq mtag (mpc:mark-tag en))
+               (if (and markbytes (mpc:att-ent en mtag))
+                 (progn
+                   (setq val (apply 'strcat (mapcar 'chr markbytes)))
+                   (mpc:set-att en mtag val)))
+               (if (and markvis (mpc:att-ent en mtag))
+                 (setq fl (mpc:att-set-vis en mtag (/= markvis 0)))
+                 (setq fl (mpc:att-flags en mtag)))
+               (strcat "OK apply-template " (mpc:safe name)
+                       " code=" (mpc:num oldcode) "->" (mpc:num code)
+                       " block=" (mpc:safe oldblk) "->" (mpc:safe (car info))
+                       (if (caddr info) (strcat " desc=" (mpc:safe (caddr info))) "")
+                       " method=" (cadr rc)
+                       " map=" (if (mpc:xd-get en 1000)
+                                 (strcat "[" (mpc:safe (mpc:xd-get en 1000)) "]")
+                                 "none")
+                       " mark=" (mpc:safe mtag)
+                       " bytes=" (mpc:bytes (cdr (assoc mtag (mpc:atts en))))
+                       " flag70=" (if fl (mpc:num fl) "?")
+                       " vis=" (if (and fl (= 0 (logand fl 1))) "yes" "no")
+                       " xdcode=" (if (mpc:xd-code en) (mpc:num (mpc:xd-code en)) "NOT-SET")
+                       " -- run (tr-cli-run \"trbldpts_a\") to re-register the database")))))))))
+
+;;; --------------------------------------------------------------------------
 ;;; PUBLIC: make one point match another
 ;;; --------------------------------------------------------------------------
 ;;; The whole "make point 1 like point 3" operation in one guarded pass:

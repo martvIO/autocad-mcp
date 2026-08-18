@@ -512,6 +512,36 @@ class FileIPCBackend(AutoCADBackend):
     async def mappit_match_point(self, name, template) -> CommandResult:
         return await self._dispatch("mappit-match-point", {"name": name, "template": template})
 
+    # --- MapPit command layer ---
+    #
+    # Arguments cross as JSON and are turned into LISP forms on the other side
+    # (see mcp-trcli-json-args in mcp_dispatch.lsp). Nested lists become point
+    # lists, so [1.0, 2.0] arrives as (1.0 2.0) -- which is what the prompt
+    # runners need.
+
+    async def trcli_run(self, name, args=None) -> CommandResult:
+        return await self._dispatch(
+            "trcli-run", {"name": name, "args": json.dumps(args or [])}
+        )
+
+    async def trcli_command(self, tokens) -> CommandResult:
+        return await self._dispatch("trcli-command", {"tokens": json.dumps(tokens or [])})
+
+    async def trcli_with_inputs(self, name, answers) -> CommandResult:
+        return await self._dispatch(
+            "trcli-with-inputs", {"name": name, "answers": json.dumps(answers or [])}
+        )
+
+    async def trcli_with_file(self, name, paths) -> CommandResult:
+        if isinstance(paths, str):
+            paths = [paths]
+        return await self._dispatch(
+            "trcli-with-file", {"name": name, "paths": json.dumps(paths or [])}
+        )
+
+    async def trcli_apply_template(self, args) -> CommandResult:
+        return await self._dispatch("trcli-apply-template", {"args": json.dumps(args or [])})
+
     async def zoom_extents(self) -> CommandResult:
         return await self._dispatch("zoom-extents", {})
 

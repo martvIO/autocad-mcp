@@ -5,6 +5,8 @@ Tools: drawing, entity, layer, block, annotation, pid, view, system
 
 from __future__ import annotations
 
+from pathlib import Path
+
 import structlog
 from mcp.server.fastmcp import FastMCP
 
@@ -467,6 +469,201 @@ async def mappit(
         return _json({"error": f"Unknown mappit operation: {operation}"})
 
     return await add_screenshot_if_available(result, include_screenshot)
+
+
+# ==========================================================================
+# 6c. trcli — the whole MapPit command layer + catalog + learning
+# ==========================================================================
+
+
+@mcp.tool(annotations={"title": "MapPit Command Layer (trcli)", "readOnlyHint": False})
+@_safe("trcli")
+async def trcli(
+    operation: str,
+    data: dict | None = None,
+    include_screenshot: bool = False,
+) -> ToolResult:
+    """Run and look up any MapPit command, dialog-free (File IPC + MapPit ARX).
+
+    ~322 named tr-cli-* wrappers cover the vendor's commands; four generic
+    runners cover everything else. Prompts come from two layers and need
+    different runners -- `command` feeds ARX prompts through the command input
+    stream, `with_inputs` shims the LISP get* family. Look a command up with
+    `catalog` first: it gives the invoke snippet, safety status and prompt list.
+
+    Running commands:
+      run          — data: {name, args?}  any tr-cli-* function, e.g.
+                     {name: "tr-cli-point-info", args: ["1"]}
+      command      — data: {tokens}       ARX-prompt runner, e.g.
+                     {tokens: ["_trqdist", [1.0,2.0], [5.0,6.0]]}
+      with_inputs  — data: {name, answers} LISP-prompt runner (points/numbers/
+                     strings; entity as handle "H:1F4")
+      with_file    — data: {name, paths}  answers getfiled without a dialog
+      status       — environment check
+
+    Knowledge:
+      catalog      — data: {query, status?, limit?}  search the command catalog
+      kb           — data: {kind?}  knowledge-base summary, or resolve a Hebrew
+                     name/code to its template ({kind: "כוך"})
+      learn        — data: {folder, limit?}  mine drawings READ-ONLY into the KB
+      make_point   — data: {name, kind, alias?}  set a point to a learned type
+                     by Hebrew name or code, e.g. {name:"1", kind:"כוך"}
+
+    Results are single-line OK/ERROR strings; Hebrew travels as byte lists.
+    """
+    data = data or {}
+    backend = await get_backend()
+
+    if operation == "run":
+        result = await backend.trcli_run(data["name"], data.get("args"))
+    elif operation == "command":
+        result = await backend.trcli_command(data["tokens"])
+    elif operation == "with_inputs":
+        result = await backend.trcli_with_inputs(data["name"], data.get("answers") or [])
+    elif operation == "with_file":
+        result = await backend.trcli_with_file(data["name"], data["paths"])
+    elif operation == "status":
+        result = await backend.trcli_run("tr-cli-status", None)
+    elif operation == "catalog":
+        return _json(_catalog_search(data.get("query", ""), data.get("status"),
+                                     int(data.get("limit", 15))))
+    elif operation == "kb":
+        return _json(_kb_query(data.get("kind")))
+    elif operation == "learn":
+        return _json(await _learn(backend, data["folder"], data.get("limit")))
+    elif operation == "make_point":
+        return _json(await _make_point(backend, data["name"], data["kind"],
+                                       data.get("alias")))
+    else:
+        return _json({"error": f"Unknown trcli operation: {operation}"})
+
+    return await add_screenshot_if_available(result, include_screenshot)
+
+
+# --- trcli helpers ---------------------------------------------------------
+
+_TRCLI_DIR = Path(__file__).resolve().parents[2] / "lisp-code" / "trcli"
+
+
+def _catalog_search(query: str, status: str | None, limit: int) -> dict:
+    """Search MAPPIT_COMMANDS.md. Pure file read -- no AutoCAD round trip."""
+    path = _TRCLI_DIR / "MAPPIT_COMMANDS.md"
+    if not path.exists():
+        return {"error": f"catalog not found: {path}"}
+    q = (query or "").strip().lower()
+    hits = []
+    for line in path.read_text(encoding="utf-8", errors="replace").splitlines():
+        if not line.startswith("| ") or line.startswith("| ---"):
+            continue
+        cells = [c.strip() for c in line.strip().strip("|").split("|")]
+        if len(cells) < 4:
+            continue
+        item, invoke, stat = cells[0], cells[1], cells[2]
+        if stat == "LABEL":
+            continue
+        if status and stat.upper() != status.upper():
+            continue
+        if q and q not in line.lower():
+            continue
+        hits.append({
+            "menu_item": item,
+            "invoke": invoke.strip("`"),
+            "status": stat,
+            "what_it_does": cells[3],
+            "notes": cells[4] if len(cells) > 4 else "",
+        })
+        if len(hits) >= limit:
+            break
+    return {"query": query, "status": status, "count": len(hits), "results": hits}
+
+
+def _kb():
+    from .mappit_kb import KnowledgeBase
+    return KnowledgeBase()
+
+
+def _kb_query(kind: str | None) -> dict:
+    kb = _kb()
+    if not kind:
+        return {"summary": kb.summary(), "kb_path": str(kb.path)}
+    hits = kb.resolve(kind)
+    return {
+        "query": kind,
+        "count": len(hits),
+        "candidates": [
+            {"code": c, "desc": e.get("desc"), "names": e.get("names", []),
+             "block": e.get("block"), "layer": e.get("layer"),
+             "seen": e.get("seen", 0), "sources": e.get("sources", []),
+             "template": kb.template(c)}
+            for c, e in hits[:10]
+        ],
+    }
+
+
+async def _learn(backend, folder: str, limit: int | None) -> dict:
+    """Mine drawings read-only via the live bridge and merge into the KB."""
+    from .mappit_learn import (EXTRACT_LISP, list_drawings, lisp_open_readonly,
+                               parse_extract, summarize_report)
+    kb = _kb()
+    files = list_drawings(folder)
+    if limit:
+        files = files[: int(limit)]
+    if not files:
+        return {"error": f"no .dwg files under {folder}"}
+
+    report = {"drawings": 0, "points": 0, "codes": {}, "new_names": [],
+              "anomalies": [], "failed": []}
+    await backend.execute_lisp(EXTRACT_LISP)
+    for f in files:
+        opened = await backend.execute_lisp(lisp_open_readonly(str(f)))
+        if not opened.ok:
+            report["failed"].append(f"{f.name}: open timed out")
+            continue
+        # The document switch is deferred; re-issuing the extractor in the new
+        # namespace is what actually activates it.
+        await backend.execute_lisp(EXTRACT_LISP)
+        got = await backend.execute_lisp("(trcli-mine-current)")
+        if not got.ok:
+            report["failed"].append(f"{f.name}: extract timed out")
+            continue
+        payload = got.payload if isinstance(got.payload, str) else str(got.payload)
+        pts = parse_extract(payload)
+        rep = kb.learn_points(pts)
+        report["drawings"] += 1
+        report["points"] += rep["points"]
+        for c, n in rep["codes"].items():
+            report["codes"][c] = report["codes"].get(c, 0) + n
+        report["new_names"].extend(rep["new_names"])
+        report["anomalies"].extend(rep["anomalies"])
+    kb.data["meta"]["drawings"] = kb.data["meta"].get("drawings", 0) + report["drawings"]
+    kb.save()
+    return {"report": report, "text": summarize_report(report),
+            "summary": kb.summary(), "kb_path": str(kb.path)}
+
+
+async def _make_point(backend, name: str, kind: str, alias: str | None) -> dict:
+    """Set a point to a learned type by Hebrew name (or code)."""
+    kb = _kb()
+    hits = kb.resolve(kind)
+    if not hits:
+        return {"error": f"'{kind}' matches no known point type. "
+                         f"Try trcli kb to list, or learn from drawings first."}
+    if len(hits) > 1:
+        return {"ambiguous": kind,
+                "candidates": [{"code": c, "desc": e.get("desc"),
+                                "names": e.get("names", []), "seen": e.get("seen", 0)}
+                               for c, e in hits[:10]],
+                "hint": "re-call make_point with kind set to the numeric code"}
+    code, entry = hits[0]
+    tpl = kb.template(code)
+    args = [name, int(code), tpl.get("map"), tpl.get("mark_bytes") or None,
+            tpl.get("mark_visible")]
+    result = await backend.trcli_apply_template(args)
+    if alias:
+        if kb.add_alias(code, alias):
+            kb.save()
+    return {"applied": tpl, "result": result.payload if result.ok else None,
+            "error": None if result.ok else result.error}
 
 
 # ==========================================================================

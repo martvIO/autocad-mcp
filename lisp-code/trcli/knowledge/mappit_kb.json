@@ -1,0 +1,6408 @@
+{
+ "codes": {
+  "10": {
+   "block": "M4001_TV",
+   "desc": "TV",
+   "fixed_mark": true,
+   "layer": "M4001",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "TV"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "1010": {
+   "block": "M1010_P",
+   "desc": "נק' נתיב מתוכנן",
+   "fixed_mark": false,
+   "layer": "M1010",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "נק' נתיב מתוכנן"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "1012": {
+   "block": "M1012_P",
+   "desc": "נק' נתיב מסומן",
+   "fixed_mark": false,
+   "layer": "M1012",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "נק' נתיב מסומן"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "1015": {
+   "block": "M1015_P",
+   "desc": "נק' נתיב מסומן",
+   "fixed_mark": false,
+   "layer": "M1015",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "נק' נתיב מסומן"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "11": {
+   "block": "M4610_WT",
+   "desc": "שעון מים",
+   "fixed_mark": true,
+   "layer": "M4610",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "שעון מים"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "12": {
+   "block": "M4610_PIPE",
+   "desc": "צינור",
+   "fixed_mark": true,
+   "layer": "M4610",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "צינור"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "13": {
+   "block": "M4610_ENCORE",
+   "desc": "הדרן",
+   "fixed_mark": true,
+   "layer": "M4610",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "הדרן"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "1501": {
+   "block": "M1501_P",
+   "desc": "DTM נק' גובה ברשת",
+   "fixed_mark": false,
+   "layer": "M1501",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "DTM נק' גובה ברשת"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "1502": {
+   "block": "M1502_P",
+   "desc": "נק' גובה כללית",
+   "fixed_mark": false,
+   "layer": "M1502",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "נק' גובה כללית"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "1509": {
+   "block": "M1509_P",
+   "desc": "מדרון תחתון",
+   "fixed_mark": false,
+   "layer": "M1509",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "מדרון תחתון"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "1510": {
+   "block": "M1510_P",
+   "desc": "מדרון עליון",
+   "fixed_mark": false,
+   "layer": "M1510",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "מדרון עליון"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "1511": {
+   "block": "M1511_P",
+   "desc": "מצוק",
+   "fixed_mark": false,
+   "layer": "M1511",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "מצוק"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "1512": {
+   "block": "M1512_P",
+   "desc": "סוללה תחתון",
+   "fixed_mark": false,
+   "layer": "M1512",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "סוללה תחתון"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "1513": {
+   "block": "M1513_P",
+   "desc": "סוללה עליון",
+   "fixed_mark": false,
+   "layer": "M1513",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "סוללה עליון"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "1610": {
+   "block": "C1610",
+   "desc": "נקודת גבול ישנה",
+   "fixed_mark": false,
+   "layer": "C1610",
+   "map": "POINT_NAME MARK_DESC * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "נקודת גבול ישנה"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "1611": {
+   "block": "C1611",
+   "desc": "נקודת גבול חדשה",
+   "fixed_mark": false,
+   "layer": "C1611",
+   "map": "POINT_NAME MARK_DESC * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "נקודת גבול חדשה"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "1615": {
+   "block": "C1615",
+   "desc": "נקודת בקרה אופקית",
+   "fixed_mark": false,
+   "layer": "C1615",
+   "map": "POINT_NAME MARK_DESC * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "נקודת בקרה אופקית"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "1616": {
+   "block": "C1616",
+   "desc": "נקודת בקרה אנכית",
+   "fixed_mark": false,
+   "layer": "C1616",
+   "map": "POINT_NAME MARK_DESC * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "נקודת בקרה אנכית"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "1617": {
+   "block": "C1617",
+   "desc": "נקודת בקרה מרחבית",
+   "fixed_mark": false,
+   "layer": "C1617",
+   "map": "POINT_NAME MARK_DESC * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "נקודת בקרה מרחבית"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "1670": {
+   "block": "C1670",
+   "desc": "נקודות מדידה כללית",
+   "fixed_mark": false,
+   "layer": "C1670",
+   "map": "POINT_NAME MARK_DESC * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "נקודות מדידה כללית"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "1710": {
+   "block": "C1710",
+   "desc": "פינת חלקה תלת ממד קיימת",
+   "fixed_mark": false,
+   "layer": "C1710_0",
+   "map": "POINT_NAME_3D COMMENT * * NONE 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "פינת חלקה תלת ממד קיימת"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "1711": {
+   "block": "C1711",
+   "desc": "פינת חלקה תלת ממד חדשה",
+   "fixed_mark": false,
+   "layer": "C1711",
+   "map": "POINT_NAME_3D COMMENT * * NONE 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "פינת חלקה תלת ממד חדשה"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "1712": {
+   "block": "C1712",
+   "desc": "נקודת גבול גריעה",
+   "fixed_mark": false,
+   "layer": "C1712",
+   "map": "POINT_NAME_3D COMMENT * * NONE 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "נקודת גבול גריעה"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "2200": {
+   "block": "M2200_P",
+   "desc": "פינת מבנה כללי",
+   "fixed_mark": false,
+   "layer": "M2200",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "פינת מבנה כללי"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "2204": {
+   "block": "M2204_P",
+   "desc": "פינת מבנה בבניה",
+   "fixed_mark": false,
+   "layer": "M2204",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "פינת מבנה בבניה"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "2207": {
+   "block": "M2207_P",
+   "desc": "פינת מבנה ארעי",
+   "fixed_mark": false,
+   "layer": "M2207",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "פינת מבנה ארעי"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "2208": {
+   "block": "M2208_P",
+   "desc": "סככה \\ פרגולה",
+   "fixed_mark": false,
+   "layer": "M2208",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "סככה \\ פרגולה"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "2211": {
+   "block": "M2211_P",
+   "desc": "פ.תחנת אוטובוס\\רכבת",
+   "fixed_mark": false,
+   "layer": "M2211",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "פ.תחנת אוטובוס\\רכבת"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "22110": {
+   "block": "M2211_S",
+   "desc": "תחנת אוטובוס\\רכבת נמתח",
+   "fixed_mark": true,
+   "layer": "M2211",
+   "map": "NAME MARK * * NONE 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "תחנת אוטובוס\\רכבת נמתח"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "22111": {
+   "block": "M2211_E",
+   "desc": "תחנת אוטובוס\\רכבת",
+   "fixed_mark": true,
+   "layer": "M2211",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "תחנת אוטובוס\\רכבת"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "2212": {
+   "block": "M2212_P",
+   "desc": "חצר פנימית",
+   "fixed_mark": false,
+   "layer": "M2212",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "חצר פנימית"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "2213": {
+   "block": "M2213_P",
+   "desc": "מבנה הרוס",
+   "fixed_mark": false,
+   "layer": "M2213",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "מבנה הרוס"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "2214": {
+   "block": "M2214_P",
+   "desc": "מבנה תת\"ק",
+   "fixed_mark": false,
+   "layer": "M2214",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "מבנה תת\"ק"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "2215": {
+   "block": "M2215_P",
+   "desc": "מקלט תת\"ק",
+   "fixed_mark": false,
+   "layer": "M2215",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "מקלט תת\"ק"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "2217": {
+   "block": "M2217_P",
+   "desc": "פינת מבנה טכני",
+   "fixed_mark": false,
+   "layer": "M2217",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "פינת מבנה טכני"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "2218": {
+   "block": "M2218_P",
+   "desc": "פינת קו הקרקע",
+   "fixed_mark": false,
+   "layer": "M2218",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "פינת קו הקרקע"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "2220": {
+   "block": "M2220_E",
+   "desc": "ג. רצפה",
+   "fixed_mark": true,
+   "layer": "M2220",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "ג. רצפה"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "2221": {
+   "block": "M2221_E",
+   "desc": "ג. גג",
+   "fixed_mark": true,
+   "layer": "M2221",
+   "map": "NAME MARK * * OH 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "ג. גג"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "2222": {
+   "block": "M2222_E",
+   "desc": "גובה נקודה תלויה",
+   "fixed_mark": true,
+   "layer": "M2222",
+   "map": "NAME MARK * * OH 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "גובה נקודה תלויה"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "2225": {
+   "block": "M2225_P",
+   "desc": "פינת פרגולה",
+   "fixed_mark": false,
+   "layer": "M2225",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "פינת פרגולה"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "2226": {
+   "block": "M2226_P",
+   "desc": "משטח כללי",
+   "fixed_mark": false,
+   "layer": "M2226",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "משטח כללי"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "2227": {
+   "block": "M2227_P",
+   "desc": "משטח עץ",
+   "fixed_mark": false,
+   "layer": "M2226",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "משטח עץ"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "2228": {
+   "block": "M2228_P",
+   "desc": "משטח בטון",
+   "fixed_mark": false,
+   "layer": "M2228",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "משטח בטון"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "2229": {
+   "block": "M2229_P",
+   "desc": "משטח אזהרה",
+   "fixed_mark": false,
+   "layer": "M2229",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "משטח אזהרה"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "2302": {
+   "block": "M2302_P",
+   "desc": "פינת יסוד",
+   "fixed_mark": false,
+   "layer": "M2302",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "פינת יסוד"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "2303": {
+   "block": "M2303_P",
+   "desc": "פינת עמוד",
+   "fixed_mark": false,
+   "layer": "M2303",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "פינת עמוד"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "2401": {
+   "block": "M2401_P",
+   "desc": "שפת כביש אספלט",
+   "fixed_mark": false,
+   "layer": "M2401",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "שפת כביש אספלט"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "24010": {
+   "block": "M2401_P",
+   "desc": "אספלט 2",
+   "fixed_mark": false,
+   "layer": "M2401",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "אספלט 2"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "2403": {
+   "block": "M2403_P",
+   "desc": "שוליים",
+   "fixed_mark": false,
+   "layer": "M2403",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "שוליים"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "24030": {
+   "block": "M2403_P",
+   "desc": "שוליים 2",
+   "fixed_mark": false,
+   "layer": "M2403",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "שוליים 2"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "2404": {
+   "block": "M2404_P",
+   "desc": "אבן שפה",
+   "fixed_mark": false,
+   "layer": "M2404",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "אבן שפה"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "24040": {
+   "block": "M2404_P",
+   "desc": "אבן שפה 2",
+   "fixed_mark": false,
+   "layer": "M2404",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "אבן שפה 2"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "2405": {
+   "block": "M2405_P",
+   "desc": "דרך עפר",
+   "fixed_mark": false,
+   "layer": "M2405",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "דרך עפר"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "24050": {
+   "block": "M2405_P",
+   "desc": "2 דרך עפר",
+   "fixed_mark": false,
+   "layer": "M2405",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "2 דרך עפר"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "2406": {
+   "block": "M2406_P",
+   "desc": "שביל",
+   "fixed_mark": false,
+   "layer": "M2406",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "שביל"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "24060": {
+   "block": "M2406_P",
+   "desc": "2 שביל",
+   "fixed_mark": false,
+   "layer": "M2406",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "2 שביל"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "2407": {
+   "block": "M2407_P",
+   "desc": "שביל מרוצף",
+   "fixed_mark": false,
+   "layer": "M2407",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "שביל מרוצף"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "24070": {
+   "block": "M2407_P",
+   "desc": "2 שביל מרוצף",
+   "fixed_mark": false,
+   "layer": "M2407",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "2 שביל מרוצף"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "2408": {
+   "block": "M2408_P",
+   "desc": "שפת מדרכה",
+   "fixed_mark": false,
+   "layer": "M2408",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "שפת מדרכה"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "24080": {
+   "block": "M2408_P",
+   "desc": "2 שפת מדרכה",
+   "fixed_mark": false,
+   "layer": "M2408",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "2 שפת מדרכה"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "2409": {
+   "block": "M2409_P",
+   "desc": "דרך בסלילה",
+   "fixed_mark": false,
+   "layer": "M2409",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "דרך בסלילה"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "24090": {
+   "block": "M2409_P",
+   "desc": "2 דרך בסלילה",
+   "fixed_mark": false,
+   "layer": "M2409",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "2 דרך בסלילה"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "2410": {
+   "block": "M2410_P",
+   "desc": "שפת כביש מרוצף",
+   "fixed_mark": false,
+   "layer": "M2410",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "שפת כביש מרוצף"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "24100": {
+   "block": "M2410_P",
+   "desc": "2 שפת כביש מרוצף",
+   "fixed_mark": false,
+   "layer": "M2410",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "2 שפת כביש מרוצף"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "2412": {
+   "block": "M2412_P",
+   "desc": "תיחום מדרגות",
+   "fixed_mark": false,
+   "layer": "M2412",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "תיחום מדרגות"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "2413": {
+   "block": "M2413_P",
+   "desc": "מסילת רכבת",
+   "fixed_mark": false,
+   "layer": "M2413",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "מסילת רכבת"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "24130": {
+   "block": "M2413_P",
+   "desc": "מסילת רכבת 2",
+   "fixed_mark": false,
+   "layer": "M2413",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "מסילת רכבת 2"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "2414": {
+   "block": "M2414_P",
+   "desc": "גשר להולכי רגל",
+   "fixed_mark": false,
+   "layer": "M2414",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "גשר להולכי רגל"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "24140": {
+   "block": "M2414_P",
+   "desc": "2 גשר להולכי רגל",
+   "fixed_mark": false,
+   "layer": "M2414",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "2 גשר להולכי רגל"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "2415": {
+   "block": "M2415_P",
+   "desc": "מנהרה",
+   "fixed_mark": false,
+   "layer": "M2415",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "מנהרה"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "24150": {
+   "block": "M2415_P",
+   "desc": "2 מנהרה",
+   "fixed_mark": false,
+   "layer": "M2415",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "2 מנהרה"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "2416": {
+   "block": "M2416_P",
+   "desc": "גשר",
+   "fixed_mark": false,
+   "layer": "M2416",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "גשר"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "24160": {
+   "block": "M2416_P",
+   "desc": "2 גשר",
+   "fixed_mark": false,
+   "layer": "M2416",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "2 גשר"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "2417": {
+   "block": "M2417_P",
+   "desc": "א. גן",
+   "fixed_mark": false,
+   "layer": "M2417",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "א. גן"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "24170": {
+   "block": "M2417_P",
+   "desc": "2 א. גן",
+   "fixed_mark": false,
+   "layer": "M2417",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "2 א. גן"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "2418": {
+   "block": "M2418_P",
+   "desc": "שביל אופניים במדרכה",
+   "fixed_mark": false,
+   "layer": "M2418",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "שביל אופניים במדרכה"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "24180": {
+   "block": "M2418_P",
+   "desc": "שביל אופניים במדרכה 2",
+   "fixed_mark": false,
+   "layer": "M2418",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "שביל אופניים במדרכה 2"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "2419": {
+   "block": "M2419_P",
+   "desc": "שביל אופניים בכביש",
+   "fixed_mark": false,
+   "layer": "M2419",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "שביל אופניים בכביש"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "24190": {
+   "block": "M2419_P",
+   "desc": "שביל אופניים בכביש 2",
+   "fixed_mark": false,
+   "layer": "M2419",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "שביל אופניים בכביש 2"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "2420": {
+   "block": "M2420_P",
+   "desc": "ציר דרך",
+   "fixed_mark": false,
+   "layer": "M2420",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "ציר דרך"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "2424": {
+   "block": "M2424_P",
+   "desc": "אבן שפה למטה",
+   "fixed_mark": false,
+   "layer": "M2424",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "אבן שפה למטה"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "24240": {
+   "block": "M2424_P",
+   "desc": "2 אבן שפה למטה",
+   "fixed_mark": false,
+   "layer": "M2424",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "2 אבן שפה למטה"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "2425": {
+   "block": "M2425_P",
+   "desc": "אבן עליה לרכב",
+   "fixed_mark": false,
+   "layer": "M2425",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "אבן עליה לרכב"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "2426": {
+   "block": "M2426_P",
+   "desc": "אבן שפה משופעת",
+   "fixed_mark": false,
+   "layer": "M2426",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "אבן שפה משופעת"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "2427": {
+   "block": "M2427_P",
+   "desc": "אבן בלימה לרכב בחניה",
+   "fixed_mark": false,
+   "layer": "M2427",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "אבן בלימה לרכב בחניה"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "2428": {
+   "block": "M2428_P",
+   "desc": "אבן מעבר/אבן שפה נמוכה",
+   "fixed_mark": false,
+   "layer": "M2428",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "אבן מעבר/אבן שפה נמוכה"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "2429": {
+   "block": "M2429_P",
+   "desc": "גבול מכפילי חניה",
+   "fixed_mark": false,
+   "layer": "M2429",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "גבול מכפילי חניה"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "2431": {
+   "block": "M2431_P",
+   "desc": "מעקה בטון",
+   "fixed_mark": false,
+   "layer": "M2431",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "מעקה בטון"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "2432": {
+   "block": "M2432_P",
+   "desc": "פסי האטה",
+   "fixed_mark": false,
+   "layer": "M2432",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "פסי האטה"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "2433": {
+   "block": "M2433_P",
+   "desc": "מסלול תעופה",
+   "fixed_mark": false,
+   "layer": "M2433",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "מסלול תעופה"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "24330": {
+   "block": "M2433_P",
+   "desc": "2 מסלול תעופה",
+   "fixed_mark": false,
+   "layer": "M2433",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "2 מסלול תעופה"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "2435": {
+   "block": "M2435_P",
+   "desc": "רמפה לנכים",
+   "fixed_mark": false,
+   "layer": "M2435",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "רמפה לנכים"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "2438": {
+   "block": "M2438_P",
+   "desc": "מעקה בטיחות",
+   "fixed_mark": false,
+   "layer": "M2438",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "מעקה בטיחות"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "2442": {
+   "block": "M2442_E",
+   "desc": "תמרור",
+   "fixed_mark": true,
+   "layer": "M2442",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "תמרור"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "2450": {
+   "block": "M2450_E",
+   "desc": "נתוני גובה בציר הדרך",
+   "fixed_mark": true,
+   "layer": "M2450",
+   "map": "NAME MARK * * OH 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "נתוני גובה בציר הדרך"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "2519": {
+   "block": "M2519_P",
+   "desc": "סימוני צבע",
+   "fixed_mark": false,
+   "layer": "M2519",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "סימוני צבע"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "2520": {
+   "block": "M2520_P",
+   "desc": "סימון צבע לחניה",
+   "fixed_mark": false,
+   "layer": "M2520",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "סימון צבע לחניה"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "2521": {
+   "block": "M2521_P",
+   "desc": "סימון חנית נכים",
+   "fixed_mark": false,
+   "layer": "M2521",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "סימון חנית נכים"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "2522": {
+   "block": "M2522_P",
+   "desc": "מעבר חציה",
+   "fixed_mark": false,
+   "layer": "M2522",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "מעבר חציה"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "2523": {
+   "block": "M2523_P",
+   "desc": "סימון חניה לטעינת רכב חשמלי",
+   "fixed_mark": false,
+   "layer": "M2523",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "סימון חניה לטעינת רכב חשמלי"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "2601": {
+   "block": "M2601_P",
+   "desc": "גדר",
+   "fixed_mark": false,
+   "layer": "M2601",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "גדר"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "26010": {
+   "block": "M2601_P",
+   "desc": "2 גדר",
+   "fixed_mark": false,
+   "layer": "M2601",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "2 גדר"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "2602": {
+   "block": "M2602_P",
+   "desc": "גדר אבן\\בטון",
+   "fixed_mark": false,
+   "layer": "M2602",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "גדר אבן\\בטון"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "26020": {
+   "block": "M2602_P",
+   "desc": "2 גדר אבן\\בטון",
+   "fixed_mark": false,
+   "layer": "M2602",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "2 גדר אבן\\בטון"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "2603": {
+   "block": "M2603_P",
+   "desc": "גדר תיל\\רשת",
+   "fixed_mark": false,
+   "layer": "M2603",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "גדר תיל\\רשת"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "26030": {
+   "block": "M2603_P",
+   "desc": "2 גדר תיל\\רשת",
+   "fixed_mark": false,
+   "layer": "M2603",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "2 גדר תיל\\רשת"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "2604": {
+   "block": "M2604_P",
+   "desc": "גדר חיה",
+   "fixed_mark": false,
+   "layer": "M2604",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "גדר חיה"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "26040": {
+   "block": "M2604_P",
+   "desc": "2 גדר חיה",
+   "fixed_mark": false,
+   "layer": "M2604",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "2 גדר חיה"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "2605": {
+   "block": "M2605_P",
+   "desc": "ק. בטון\\תומך",
+   "fixed_mark": false,
+   "layer": "M2605",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "ק. בטון\\תומך"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "26050": {
+   "block": "M2605_P",
+   "desc": "2 ק. בטון\\תומך",
+   "fixed_mark": false,
+   "layer": "M2605",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "2 ק. בטון\\תומך"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "2606": {
+   "block": "M2606_P",
+   "desc": "טרסה",
+   "fixed_mark": false,
+   "layer": "M2606",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "טרסה"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "26060": {
+   "block": "M2606_P",
+   "desc": "2 טרסה",
+   "fixed_mark": false,
+   "layer": "M2606",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "2 טרסה"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "2607": {
+   "block": "M2607_P",
+   "desc": "גדר פח ארעית (איסכורית)",
+   "fixed_mark": false,
+   "layer": "M2607",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "גדר פח ארעית (איסכורית)"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "2608": {
+   "block": "M2608_P",
+   "desc": "גדר עץ",
+   "fixed_mark": false,
+   "layer": "M2608",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "גדר עץ"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "2609": {
+   "block": "M2609_P",
+   "desc": "גדר ברזל/פלדה",
+   "fixed_mark": false,
+   "layer": "M2609",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "גדר ברזל/פלדה"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "2611": {
+   "block": "M2611_E",
+   "desc": "מחסום לחציית מסילת רכבת",
+   "fixed_mark": true,
+   "layer": "M2611",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "מחסום לחציית מסילת רכבת"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "2612": {
+   "block": "M2612_P",
+   "desc": "שער",
+   "fixed_mark": false,
+   "layer": "M2612",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "שער"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "26121": {
+   "block": "M2612_E",
+   "desc": "שער",
+   "fixed_mark": true,
+   "layer": "M2612",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "שער"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "2651": {
+   "block": "M2651_E",
+   "desc": "נק' גובה ראש קיר",
+   "fixed_mark": true,
+   "layer": "M2651",
+   "map": "NAME MARK * * OH 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "נק' גובה ראש קיר"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "2801": {
+   "block": "M2801_E",
+   "desc": "עץ",
+   "fixed_mark": true,
+   "layer": "M2801",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "עץ"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "28011": {
+   "block": "M2801_P",
+   "desc": "פ. עץ",
+   "fixed_mark": false,
+   "layer": "M2801",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "פ. עץ"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "2802": {
+   "block": "M2802_P",
+   "desc": "פ.צמחיה נמוכה/גינה/שיח",
+   "fixed_mark": false,
+   "layer": "M2802",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "פ.צמחיה נמוכה/גינה/שיח"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "2803": {
+   "block": "M2803_P",
+   "desc": "פ. שטח חקלאי מעובד",
+   "fixed_mark": false,
+   "layer": "M2803",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "פ. שטח חקלאי מעובד"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "2804": {
+   "block": "M2804_P",
+   "desc": "פ. קבוצת עצים/ חורש",
+   "fixed_mark": false,
+   "layer": "M2804",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "פ. קבוצת עצים/ חורש"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "2805": {
+   "block": "M2805_P",
+   "desc": "פ. מטע",
+   "fixed_mark": false,
+   "layer": "M2805",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "פ. מטע"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "2809": {
+   "block": "M2809_P",
+   "desc": "פ. דשא",
+   "fixed_mark": false,
+   "layer": "M2809",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "פ. דשא"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "2810": {
+   "block": "M2810_P",
+   "desc": "פ. תכסית חול",
+   "fixed_mark": false,
+   "layer": "M2810",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "פ. תכסית חול"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "2811": {
+   "block": "M2811_P",
+   "desc": "פ. תכסית חצץ",
+   "fixed_mark": false,
+   "layer": "M2811",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "פ. תכסית חצץ"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "2812": {
+   "block": "M2812_P",
+   "desc": "פ. תכסית סלעית",
+   "fixed_mark": false,
+   "layer": "M2812",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "פ. תכסית סלעית"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "2817": {
+   "block": "M2817_E",
+   "desc": "גדם",
+   "fixed_mark": true,
+   "layer": "M2817",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "גדם"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "2820": {
+   "block": "M2820_E",
+   "desc": "עץ לשימור",
+   "fixed_mark": true,
+   "layer": "M2820",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "עץ לשימור"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "28200": {
+   "block": "M2820_P",
+   "desc": "פינת עצים לשימור",
+   "fixed_mark": false,
+   "layer": "M2820",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "פינת עצים לשימור"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "2830": {
+   "block": "M2830_E",
+   "desc": "עץ להעתקה",
+   "fixed_mark": true,
+   "layer": "M2830",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "עץ להעתקה"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "28300": {
+   "block": "M2830_P",
+   "desc": "פינת עצים להעתקה",
+   "fixed_mark": false,
+   "layer": "M2830",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "פינת עצים להעתקה"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "2840": {
+   "block": "M2840_E",
+   "desc": "עץ לכריתה",
+   "fixed_mark": true,
+   "layer": "M2840",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "עץ לכריתה"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "28400": {
+   "block": "M2840_P",
+   "desc": "פינת עצים לכריתה",
+   "fixed_mark": false,
+   "layer": "M2840",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "פינת עצים לכריתה"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "2850": {
+   "block": "M2850_E",
+   "desc": "עץ לסקר",
+   "fixed_mark": false,
+   "layer": "M2850",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "עץ לסקר"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "28500": {
+   "block": "M2850_P",
+   "desc": "פינת עץ לסקר",
+   "fixed_mark": false,
+   "layer": "M2850",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "פינת עץ לסקר"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "3001": {
+   "block": "M3001_P",
+   "desc": "שפת ואדי",
+   "fixed_mark": false,
+   "layer": "M3001",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "שפת ואדי"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "3002": {
+   "block": "M3002_P",
+   "desc": "שפת נחל",
+   "fixed_mark": false,
+   "layer": "M3002",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "שפת נחל"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "3003": {
+   "block": "M3003_P",
+   "desc": "קו מים-מדוד",
+   "fixed_mark": false,
+   "layer": "M3003",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "קו מים-מדוד"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "4001": {
+   "block": "M4001_E",
+   "desc": "גוב תקשורת",
+   "fixed_mark": true,
+   "layer": "M4001",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "גוב תקשורת"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "40010": {
+   "block": "M4001_P",
+   "desc": "פ.גוב תקשורת",
+   "fixed_mark": false,
+   "layer": "M4001",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "פ.גוב תקשורת"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "40011": {
+   "block": "M4001_S",
+   "desc": "גוב תקשורת נמתח",
+   "fixed_mark": true,
+   "layer": "M4001",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "גוב תקשורת נמתח"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "4002": {
+   "block": "M4002_E",
+   "desc": "גוב תקשורת עגול",
+   "fixed_mark": true,
+   "layer": "M4002",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "גוב תקשורת עגול"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "40020": {
+   "block": "M4002_S",
+   "desc": "גוב תקשורת נמתח",
+   "fixed_mark": true,
+   "layer": "M4002",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "גוב תקשורת נמתח"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "40022": {
+   "block": "M4002_P",
+   "desc": "פ.גוב תקשורת",
+   "fixed_mark": false,
+   "layer": "M4002",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "פ.גוב תקשורת"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "4007": {
+   "block": "M4007_E",
+   "desc": "עמוד תמך",
+   "fixed_mark": true,
+   "layer": "M4007",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "עמוד תמך"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "4008": {
+   "block": "M4008_E",
+   "desc": "עוגן קרקעי",
+   "fixed_mark": true,
+   "layer": "M4008",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "עוגן קרקעי"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "4009": {
+   "block": "M4009_P",
+   "desc": "כבל עוגן",
+   "fixed_mark": false,
+   "layer": "M4009",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "כבל עוגן"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "4011": {
+   "block": "M4011_P",
+   "desc": "נק' קו תקשורת עילי",
+   "fixed_mark": false,
+   "layer": "M4011",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "נק' קו תקשורת עילי"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "4015": {
+   "block": "M4015_P",
+   "desc": "כבל תקשורת תת\"ק",
+   "fixed_mark": false,
+   "layer": "M4015",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "כבל תקשורת תת\"ק"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "4017": {
+   "block": "M4017_E",
+   "desc": "ארון תקשורת",
+   "fixed_mark": true,
+   "layer": "M4017",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "ארון תקשורת"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "40170": {
+   "block": "M4017_P",
+   "desc": "פ.ארון תקשורת",
+   "fixed_mark": false,
+   "layer": "M4017",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "פ.ארון תקשורת"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "40171": {
+   "block": "M4017_S",
+   "desc": "ארון תקשורת נמתח",
+   "fixed_mark": true,
+   "layer": "M4017",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "ארון תקשורת נמתח"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "4023": {
+   "block": "M4023_E",
+   "desc": "תא טלפון ציבורי",
+   "fixed_mark": true,
+   "layer": "M4023",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "תא טלפון ציבורי"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "4035": {
+   "block": "M4035_P",
+   "desc": "פ. פילר תקשורת",
+   "fixed_mark": false,
+   "layer": "M4035",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "פ. פילר תקשורת"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "4036": {
+   "block": "M4036_E",
+   "desc": "תורן",
+   "fixed_mark": true,
+   "layer": "M4036",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "תורן"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "40360": {
+   "block": "M4036_P",
+   "desc": "פ.תורן",
+   "fixed_mark": false,
+   "layer": "M4036",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "פ.תורן"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "40361": {
+   "block": "M4036_S",
+   "desc": "תורן נמתח",
+   "fixed_mark": true,
+   "layer": "M4036",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "תורן נמתח"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "4037": {
+   "block": "M4037_E",
+   "desc": "אנטנה",
+   "fixed_mark": true,
+   "layer": "M4037",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "אנטנה"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "4040": {
+   "block": "M4040_P",
+   "desc": "שרוול תקשורת",
+   "fixed_mark": false,
+   "layer": "M4040",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "שרוול תקשורת"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "4045": {
+   "block": "M4045_E",
+   "desc": "מצלמה",
+   "fixed_mark": true,
+   "layer": "M4045",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "מצלמה"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "4050": {
+   "block": "M4050_E",
+   "desc": "אביזר תקשורת כללי",
+   "fixed_mark": true,
+   "layer": "M4050",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "אביזר תקשורת כללי"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "40500": {
+   "block": "M4050_P",
+   "desc": "פ.אביזר תקשורת כללי",
+   "fixed_mark": false,
+   "layer": "M4050",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "פ.אביזר תקשורת כללי"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "40501": {
+   "block": "M4050_S",
+   "desc": "א.תקשורת כללי נמתח",
+   "fixed_mark": true,
+   "layer": "M4050",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "א.תקשורת כללי נמתח"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "4051": {
+   "block": "M4051_E",
+   "desc": "גובה כבל",
+   "fixed_mark": false,
+   "layer": "M4051",
+   "map": "NAME MARK * * OH 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "גובה כבל"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "4052": {
+   "block": "M4052_E",
+   "desc": "עמוד תקשורת",
+   "fixed_mark": true,
+   "layer": "M4052",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "עמוד תקשורת"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "4402": {
+   "block": "M4402_E",
+   "desc": "עמוד תאורה",
+   "fixed_mark": true,
+   "layer": "M4402",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "עמוד תאורה"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "4404": {
+   "block": "M4404_P",
+   "desc": "כבל תאורה תת\"ק",
+   "fixed_mark": false,
+   "layer": "M4404",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "כבל תאורה תת\"ק"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "4405": {
+   "block": "M4405_P",
+   "desc": "כבל תאורה עילי",
+   "fixed_mark": false,
+   "layer": "M4405",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "כבל תאורה עילי"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "4406": {
+   "block": "M4406_E",
+   "desc": "מרכזיה",
+   "fixed_mark": true,
+   "layer": "M4406",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "מרכזיה"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "44060": {
+   "block": "M4406_P",
+   "desc": "פ.מרכזיה",
+   "fixed_mark": false,
+   "layer": "M4406",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "פ.מרכזיה"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "44061": {
+   "block": "M4406_S",
+   "desc": "מרכזיה נמתח",
+   "fixed_mark": true,
+   "layer": "M4406",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "מרכזיה נמתח"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "4409": {
+   "block": "M4409_E",
+   "desc": "רמזור",
+   "fixed_mark": true,
+   "layer": "M4409",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "רמזור"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "4429": {
+   "block": "M4429_E",
+   "desc": "שוחת מאור",
+   "fixed_mark": true,
+   "layer": "M4429",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "שוחת מאור"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "44290": {
+   "block": "M4429_P",
+   "desc": "פ.שוחת מאור",
+   "fixed_mark": false,
+   "layer": "M4429",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "פ.שוחת מאור"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "44291": {
+   "block": "M4429_S",
+   "desc": "שוחת מאור נמתח",
+   "fixed_mark": true,
+   "layer": "M4429",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "שוחת מאור נמתח"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "4440": {
+   "block": "M4440_P",
+   "desc": "פ. שרוול תת\"ג",
+   "fixed_mark": false,
+   "layer": "M4440",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "פ. שרוול תת\"ג"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "4451": {
+   "block": "M4451_E",
+   "desc": "גובה כבל",
+   "fixed_mark": false,
+   "layer": "M4451",
+   "map": "NAME MARK * * OH 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "גובה כבל"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "4452": {
+   "block": "M4452_E",
+   "desc": "מרכזית רמזורים",
+   "fixed_mark": true,
+   "layer": "M4452",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "מרכזית רמזורים"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "44520": {
+   "block": "M4452_P",
+   "desc": "פ.מרכזית רמזורים",
+   "fixed_mark": false,
+   "layer": "M4452",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "פ.מרכזית רמזורים"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "44521": {
+   "block": "M4452_S",
+   "desc": "מרכזית רמזורים נמתח",
+   "fixed_mark": true,
+   "layer": "M4452",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "מרכזית רמזורים נמתח"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "4453": {
+   "block": "M4453_E",
+   "desc": "שוחת רמזורים",
+   "fixed_mark": true,
+   "layer": "M4453",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "שוחת רמזורים"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "44530": {
+   "block": "M4453_P",
+   "desc": "פ.שוחת רמזורים",
+   "fixed_mark": false,
+   "layer": "M4453",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "פ.שוחת רמזורים"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "44531": {
+   "block": "M4453_S",
+   "desc": "שוחת רמזורים נמתח",
+   "fixed_mark": true,
+   "layer": "M4453",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "שוחת רמזורים נמתח"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "4455": {
+   "block": "M4455_P",
+   "desc": "כבל רמזור",
+   "fixed_mark": false,
+   "layer": "M4455",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "כבל רמזור"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "4601": {
+   "block": "M4601_P",
+   "desc": "קו מים עילי",
+   "fixed_mark": false,
+   "layer": "M4601",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "קו מים עילי"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "4602": {
+   "block": "M4602_P",
+   "desc": "קו מים תת קרקעי",
+   "fixed_mark": false,
+   "layer": "M4602",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "קו מים תת קרקעי"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "4609": {
+   "block": "M4609_E",
+   "desc": "מגוף",
+   "fixed_mark": true,
+   "layer": "M4609",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "מגוף"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "4610": {
+   "block": "M4610_E",
+   "desc": "מד מים",
+   "fixed_mark": true,
+   "layer": "M4610",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "מד מים"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "4611": {
+   "block": "M4611_E",
+   "desc": "הדרנט",
+   "fixed_mark": true,
+   "layer": "M4611",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "הדרנט"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "4613": {
+   "block": "M4613_E",
+   "desc": "מתקן שאיבה",
+   "fixed_mark": true,
+   "layer": "M4613",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "מתקן שאיבה"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "46130": {
+   "block": "M4613_P",
+   "desc": "פ.מתקן שאיבה",
+   "fixed_mark": false,
+   "layer": "M4613",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "פ.מתקן שאיבה"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "46131": {
+   "block": "M4613_S",
+   "desc": "מתקן שאיבה נמתח",
+   "fixed_mark": true,
+   "layer": "M4613",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "מתקן שאיבה נמתח"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "4614": {
+   "block": "M4614_E",
+   "desc": "חיבור מקורות",
+   "fixed_mark": true,
+   "layer": "4614",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "חיבור מקורות"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "4615": {
+   "block": "M4615_E",
+   "desc": "שוחת מים",
+   "fixed_mark": true,
+   "layer": "M4615",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "שוחת מים"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "46150": {
+   "block": "M4615_P",
+   "desc": "פ.שוחת מים",
+   "fixed_mark": false,
+   "layer": "M4615",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "פ.שוחת מים"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "46151": {
+   "block": "M4615_S",
+   "desc": "שוחת מים נמתח",
+   "fixed_mark": true,
+   "layer": "M4615",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "שוחת מים נמתח"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "4616": {
+   "block": "M4616_E",
+   "desc": "זקף מים",
+   "fixed_mark": true,
+   "layer": "M4616",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "זקף מים"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "4617": {
+   "block": "M4617_P",
+   "desc": "קו מקורות",
+   "fixed_mark": false,
+   "layer": "M4617",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "קו מקורות"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "4618": {
+   "block": "M4618_E",
+   "desc": "ארון כיבוי אש",
+   "fixed_mark": true,
+   "layer": "M4618",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "ארון כיבוי אש"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "46180": {
+   "block": "M4618_S",
+   "desc": "תא מגופים תת\"ק נמתח",
+   "fixed_mark": true,
+   "layer": "M4618",
+   "map": "NAME MARK * * NONE 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "תא מגופים תת\"ק נמתח"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "46181": {
+   "block": "M4618_P",
+   "desc": "פ.ארון כיבוי אש",
+   "fixed_mark": false,
+   "layer": "M4618",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "פ.ארון כיבוי אש"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "4620": {
+   "block": "M4620_P",
+   "desc": "קו מש\"ל",
+   "fixed_mark": false,
+   "layer": "M4620",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "קו מש\"ל"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "4630": {
+   "block": "M4630_E",
+   "desc": "תא מגופים תת\"ק",
+   "fixed_mark": true,
+   "layer": "M4630",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "תא מגופים תת\"ק"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "46300": {
+   "block": "M4630_P",
+   "desc": "פ.תא מגופים תת\"ק",
+   "fixed_mark": false,
+   "layer": "M4630",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "פ.תא מגופים תת\"ק"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "46301": {
+   "block": "M4630_S",
+   "desc": "תא מגופים תת\"ק נמתח",
+   "fixed_mark": true,
+   "layer": "M4630",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "תא מגופים תת\"ק נמתח"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "4631": {
+   "block": "M4631_E",
+   "desc": "ארון אביזרים",
+   "fixed_mark": true,
+   "layer": "M4631",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "ארון אביזרים"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "46310": {
+   "block": "M4631_P",
+   "desc": "פ.ארון אביזרים",
+   "fixed_mark": false,
+   "layer": "M4631",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "פ.ארון אביזרים"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "46311": {
+   "block": "M4631_S",
+   "desc": "ארון אביזרים נמתח",
+   "fixed_mark": true,
+   "layer": "M4631",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "ארון אביזרים נמתח"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "4635": {
+   "block": "M4635_P",
+   "desc": "גמל מים",
+   "fixed_mark": false,
+   "layer": "M4635",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "גמל מים"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "4640": {
+   "block": "M4640_E",
+   "desc": "חיבור צרכן",
+   "fixed_mark": true,
+   "layer": "M4640",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "חיבור צרכן"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "4650": {
+   "block": "M4650_E",
+   "desc": "אביזר כללי",
+   "fixed_mark": true,
+   "layer": "M4650",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "אביזר כללי"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "46500": {
+   "block": "M4650_P",
+   "desc": "פ.אביזר כללי",
+   "fixed_mark": false,
+   "layer": "M4650",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "פ.אביזר כללי"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "46501": {
+   "block": "M4650_S",
+   "desc": "אביזר כללי נמתח",
+   "fixed_mark": true,
+   "layer": "M4650",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "אביזר כללי נמתח"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "4651": {
+   "block": "M4651_E",
+   "desc": "נתוני גובה",
+   "fixed_mark": false,
+   "layer": "M4651",
+   "map": "NAME MARK * * OH 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "נתוני גובה"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "4801": {
+   "block": "M4801_P",
+   "desc": "קו ביוב תת קרקעי",
+   "fixed_mark": false,
+   "layer": "M4801",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "קו ביוב תת קרקעי"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "4802": {
+   "block": "M4802_P",
+   "desc": "קו סניקה",
+   "fixed_mark": false,
+   "layer": "M4802",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "קו סניקה"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "4804": {
+   "block": "M4804_E",
+   "desc": "שוחת ביוב",
+   "fixed_mark": true,
+   "layer": "M4804",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "שוחת ביוב"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "48040": {
+   "block": "M4804_P",
+   "desc": "פ.שוחת ביוב",
+   "fixed_mark": false,
+   "layer": "M4804",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "פ.שוחת ביוב"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "48041": {
+   "block": "M4804_S",
+   "desc": "שוחת ביוב נמתח",
+   "fixed_mark": true,
+   "layer": "M4804",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "שוחת ביוב נמתח"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "4805": {
+   "block": "M4805_E",
+   "desc": "משאבה",
+   "fixed_mark": true,
+   "layer": "M4805",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "משאבה"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "48050": {
+   "block": "M4805_P",
+   "desc": "פ.משאבה",
+   "fixed_mark": false,
+   "layer": "M4805",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "פ.משאבה"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "48051": {
+   "block": "M4805_S",
+   "desc": "משאבה נמתח",
+   "fixed_mark": true,
+   "layer": "M4805",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "משאבה נמתח"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "4807": {
+   "block": "M4807_E",
+   "desc": "נשם",
+   "fixed_mark": true,
+   "layer": "M4807",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "נשם"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "4820": {
+   "block": "M4820_P",
+   "desc": "בריכת חימצון",
+   "fixed_mark": false,
+   "layer": "M4820",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "בריכת חימצון"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "4850": {
+   "block": "M4850_E",
+   "desc": "אביזר ביוב כללי",
+   "fixed_mark": true,
+   "layer": "M4850",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "אביזר ביוב כללי"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "48500": {
+   "block": "M4850_P",
+   "desc": "פ.אביזר ביוב כללי",
+   "fixed_mark": false,
+   "layer": "M4850",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "פ.אביזר ביוב כללי"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "48501": {
+   "block": "M4850_S",
+   "desc": "א.ביוב כללי נמתח",
+   "fixed_mark": true,
+   "layer": "M4850",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "א.ביוב כללי נמתח"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "4851": {
+   "block": "M4851_E",
+   "desc": "גובה קו ביוב",
+   "fixed_mark": false,
+   "layer": "M4851",
+   "map": "NAME MARK * * OH 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "גובה קו ביוב"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "4901": {
+   "block": "M4901_P",
+   "desc": "קו ניקוז",
+   "fixed_mark": false,
+   "layer": "M4901",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "קו ניקוז"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "4902": {
+   "block": "M4902_E",
+   "desc": "שוחת ניקוז",
+   "fixed_mark": true,
+   "layer": "M4902",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "שוחת ניקוז"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "49020": {
+   "block": "M4902_P",
+   "desc": "פ.שוחת ניקוז",
+   "fixed_mark": false,
+   "layer": "M4902",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "פ.שוחת ניקוז"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "49021": {
+   "block": "M4902_S",
+   "desc": "שוחת ניקוז נמתח",
+   "fixed_mark": true,
+   "layer": "M4902",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "שוחת ניקוז נמתח"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "4903": {
+   "block": "M4903_E",
+   "desc": "קולטן ניקוז",
+   "fixed_mark": true,
+   "layer": "M4903",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "קולטן ניקוז"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "49030": {
+   "block": "M4903_P",
+   "desc": "פ.קולטן ניקוז",
+   "fixed_mark": false,
+   "layer": "M4903",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "פ.קולטן ניקוז"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "49031": {
+   "block": "M4903_S",
+   "desc": "קולטן ניקוז נמתח",
+   "fixed_mark": true,
+   "layer": "",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "קולטן ניקוז נמתח"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "4904": {
+   "block": "M4904_P",
+   "desc": "תעלת ניקוז",
+   "fixed_mark": false,
+   "layer": "4904",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "תעלת ניקוז"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "4905": {
+   "block": "M4905_E",
+   "desc": "מוצא ניקוז",
+   "fixed_mark": true,
+   "layer": "M4905",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "מוצא ניקוז"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "4906": {
+   "block": "M4906_E",
+   "desc": "שוחה עם קולטן",
+   "fixed_mark": true,
+   "layer": "M4906",
+   "map": "NONE DESC * * TL 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "שוחה עם קולטן"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "4909": {
+   "block": "M4909_P",
+   "desc": "מובל ניקוז",
+   "fixed_mark": false,
+   "layer": "M4909",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "מובל ניקוז"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "4910": {
+   "block": "M4910_P",
+   "desc": "מעביר מים",
+   "fixed_mark": false,
+   "layer": "M4910",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "מעביר מים"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "4940": {
+   "block": "M4940_P",
+   "desc": "דופן תעלה",
+   "fixed_mark": false,
+   "layer": "M4940",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "דופן תעלה"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "4941": {
+   "block": "M4941_P",
+   "desc": "דופן מובל ניקוז",
+   "fixed_mark": false,
+   "layer": "M4941",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "דופן מובל ניקוז"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "4950": {
+   "block": "M4950_E",
+   "desc": "אביזר ניקוז כללי",
+   "fixed_mark": true,
+   "layer": "M4950",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "אביזר ניקוז כללי"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "49500": {
+   "block": "M4950_P",
+   "desc": "פ.אביזר ניקוז כללי",
+   "fixed_mark": false,
+   "layer": "M4903",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "פ.אביזר ניקוז כללי"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "49501": {
+   "block": "M4950_S",
+   "desc": "א.ניקוז כללי נמתח",
+   "fixed_mark": true,
+   "layer": "M4950",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "א.ניקוז כללי נמתח"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "4951": {
+   "block": "M4951_E",
+   "desc": "גובה קו ניקוז",
+   "fixed_mark": false,
+   "layer": "M4951",
+   "map": "NAME MARK * * OH 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "גובה קו ניקוז"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "5104": {
+   "block": "M5104_P",
+   "desc": "קו גז תת\"ק",
+   "fixed_mark": false,
+   "layer": "M5104",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "קו גז תת\"ק"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "5105": {
+   "block": "M5105_P",
+   "desc": "קו גז עילי",
+   "fixed_mark": false,
+   "layer": "M5105",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "קו גז עילי"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "5111": {
+   "block": "M5111_E",
+   "desc": "צובר גז תת\"ג",
+   "fixed_mark": true,
+   "layer": "M5111",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "צובר גז תת\"ג"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "51110": {
+   "block": "M5111_P",
+   "desc": "פ.צובר גז תת\"ג",
+   "fixed_mark": false,
+   "layer": "M5111",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "פ.צובר גז תת\"ג"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "51111": {
+   "block": "M5111_S",
+   "desc": "צובר גז תת\"ג נמתח",
+   "fixed_mark": true,
+   "layer": "M5111",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "צובר גז תת\"ג נמתח"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "5131": {
+   "block": "M5131_E",
+   "desc": "מונה גז",
+   "fixed_mark": true,
+   "layer": "M5131",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "מונה גז"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "5140": {
+   "block": "M5140_P",
+   "desc": "שרוול גז",
+   "fixed_mark": false,
+   "layer": "M5140",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "שרוול גז"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "51422": {
+   "block": "M5147_P",
+   "desc": "פ.מיכל דלק",
+   "fixed_mark": false,
+   "layer": "M5147",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "פ.מיכל דלק"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "5145": {
+   "block": "M5145_E",
+   "desc": "שוחת גז",
+   "fixed_mark": true,
+   "layer": "M5145",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "שוחת גז"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "51450": {
+   "block": "M5145_P",
+   "desc": "פ.שוחת גז",
+   "fixed_mark": false,
+   "layer": "M5145",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "פ.שוחת גז"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "51451": {
+   "block": "M5145_S",
+   "desc": "שוחת גז נמתח",
+   "fixed_mark": true,
+   "layer": "M5145",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "שוחת גז נמתח"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "5146": {
+   "block": "M5146_E",
+   "desc": "עמוד סימון תתק",
+   "fixed_mark": true,
+   "layer": "M5146",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "עמוד סימון תתק"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "5147": {
+   "block": "M5147_E",
+   "desc": "מיכל גז",
+   "fixed_mark": true,
+   "layer": "M5147",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "מיכל גז"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "51470": {
+   "block": "M5147_S",
+   "desc": "מיכל דלק נמתח",
+   "fixed_mark": true,
+   "layer": "M5147",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "מיכל דלק נמתח"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "5148": {
+   "block": "M5148_E",
+   "desc": "עמדת תדלוק גז",
+   "fixed_mark": true,
+   "layer": "M5148",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "עמדת תדלוק גז"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "51480": {
+   "block": "M5148_P",
+   "desc": "פ.עמדת תדלוק גז",
+   "fixed_mark": false,
+   "layer": "M5148",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "פ.עמדת תדלוק גז"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "51481": {
+   "block": "M5148_S",
+   "desc": "עמדת תדלוק גז נמתח",
+   "fixed_mark": true,
+   "layer": "M5148",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "עמדת תדלוק גז נמתח"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "5150": {
+   "block": "M5150_E",
+   "desc": "אביזר כללי",
+   "fixed_mark": true,
+   "layer": "M5150",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "אביזר כללי"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "51500": {
+   "block": "M5150_P",
+   "desc": "פ.אביזר כללי",
+   "fixed_mark": false,
+   "layer": "M5150",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "פ.אביזר כללי"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "51501": {
+   "block": "M5150_S",
+   "desc": "אביזר כללי נמתח",
+   "fixed_mark": true,
+   "layer": "M5150",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "אביזר כללי נמתח"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "5151": {
+   "block": "M5151_E",
+   "desc": "גובה צנרת",
+   "fixed_mark": false,
+   "layer": "M5151",
+   "map": "NAME MARK * * OH 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "גובה צנרת"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "5202": {
+   "block": "M5202_E",
+   "desc": "ספסל/שולחן",
+   "fixed_mark": true,
+   "layer": "M5202",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "ספסל/שולחן"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "52020": {
+   "block": "M5202_P",
+   "desc": "פ.ספסל/שולחן",
+   "fixed_mark": false,
+   "layer": "M5202",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "פ.ספסל/שולחן"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "52021": {
+   "block": "M5202_S",
+   "desc": "ספסל/שולחן נמתח",
+   "fixed_mark": true,
+   "layer": "M5202",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "ספסל/שולחן נמתח"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "5207": {
+   "block": "M5207_E",
+   "desc": "מתקן לפח",
+   "fixed_mark": true,
+   "layer": "M5207",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "מתקן לפח"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "52070": {
+   "block": "M5207_P",
+   "desc": "פ.מתקן לפח",
+   "fixed_mark": false,
+   "layer": "M5207",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "פ.מתקן לפח"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "52071": {
+   "block": "M5207_S",
+   "desc": "מתקן לפח נמתח",
+   "fixed_mark": true,
+   "layer": "M5207",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "מתקן לפח נמתח"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "5211": {
+   "block": "M5211_E",
+   "desc": "פסל",
+   "fixed_mark": true,
+   "layer": "M5211",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "פסל"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "52110": {
+   "block": "M5211_P",
+   "desc": "פ.פסל",
+   "fixed_mark": false,
+   "layer": "M5211",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "פ.פסל"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "52111": {
+   "block": "M5211_S",
+   "desc": "פסל נמתח",
+   "fixed_mark": true,
+   "layer": "M5211",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "פסל נמתח"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "5212": {
+   "block": "M5212_E",
+   "desc": "מזרקה",
+   "fixed_mark": true,
+   "layer": "M5212",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "מזרקה"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "52120": {
+   "block": "M5212_P",
+   "desc": "פ.מזרקה",
+   "fixed_mark": false,
+   "layer": "M5212",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "פ.מזרקה"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "52121": {
+   "block": "M5212_S",
+   "desc": "מזרקה נמתח",
+   "fixed_mark": true,
+   "layer": "M5212",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "מזרקה נמתח"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "5213": {
+   "block": "M5213_E",
+   "desc": "ברזיה",
+   "fixed_mark": true,
+   "layer": "M5213",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "ברזיה"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "52130": {
+   "block": "M5213_P",
+   "desc": "פ.ברזיה",
+   "fixed_mark": false,
+   "layer": "M5213",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "פ.ברזיה"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "52131": {
+   "block": "M5213_S",
+   "desc": "ברזיה נמתח",
+   "fixed_mark": true,
+   "layer": "M5213",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "ברזיה נמתח"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "5220": {
+   "block": "M5220_E",
+   "desc": "שוחה כללית",
+   "fixed_mark": true,
+   "layer": "M5220",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "שוחה כללית"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "52200": {
+   "block": "M5220_P",
+   "desc": "כוך",
+   "fixed_mark": false,
+   "layer": "M5220",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "כוך"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "52201": {
+   "block": "M5220_S",
+   "desc": "כוך נמתח",
+   "fixed_mark": true,
+   "layer": "M5220",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "כוך נמתח"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "5221": {
+   "block": "M5221_E",
+   "desc": "ארון תשתיות כללי",
+   "fixed_mark": true,
+   "layer": "M5221",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "ארון תשתיות כללי"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "52210": {
+   "block": "M5221_P",
+   "desc": "פ.ארון תשתיות כללי",
+   "fixed_mark": false,
+   "layer": "M5221",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "פ.ארון תשתיות כללי"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "52211": {
+   "block": "M5221_S",
+   "desc": "ארון תשתיות כללי נמתח",
+   "fixed_mark": true,
+   "layer": "M5221",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "ארון תשתיות כללי נמתח"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "5236": {
+   "block": "M5236_E",
+   "desc": "שלט כללי",
+   "fixed_mark": true,
+   "layer": "M5236",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "שלט כללי"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "52360": {
+   "block": "M5236_P",
+   "desc": "פ.שלט כללי",
+   "fixed_mark": false,
+   "layer": "M5236",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "פ.שלט כללי"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "52361": {
+   "block": "M5236_S",
+   "desc": "שלט כללי נמתח",
+   "fixed_mark": true,
+   "layer": "M5236",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "שלט כללי נמתח"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "5237": {
+   "block": "M5237_E",
+   "desc": "עמוד כללי מרובע",
+   "fixed_mark": true,
+   "layer": "M5237",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "עמוד כללי מרובע"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "52370": {
+   "block": "M5237_P",
+   "desc": "פ.עמוד כללי מרובע",
+   "fixed_mark": false,
+   "layer": "M5237",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "פ.עמוד כללי מרובע"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "52371": {
+   "block": "M5237_S",
+   "desc": "עמוד כללי מרובע נמתח",
+   "fixed_mark": true,
+   "layer": "M5237",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "עמוד כללי מרובע נמתח"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "5238": {
+   "block": "M5238_E",
+   "desc": "עמוד כללי עגול",
+   "fixed_mark": true,
+   "layer": "M5238",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "עמוד כללי עגול"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "52380": {
+   "block": "M5238_P",
+   "desc": "פ.עמוד כללי עגול",
+   "fixed_mark": false,
+   "layer": "M5238",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "פ.עמוד כללי עגול"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "52381": {
+   "block": "M5238_S",
+   "desc": "עמוד כללי עגול נמתח",
+   "fixed_mark": true,
+   "layer": "M5238",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "עמוד כללי עגול נמתח"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "5250": {
+   "block": "M5250_E",
+   "desc": "אדנית",
+   "fixed_mark": true,
+   "layer": "M5250",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "אדנית"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "52500": {
+   "block": "M5250_P",
+   "desc": "פ.אדנית",
+   "fixed_mark": false,
+   "layer": "M5250",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "פ.אדנית"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "52501": {
+   "block": "M5250_S",
+   "desc": "אדנית נמתח",
+   "fixed_mark": true,
+   "layer": "M5250",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "אדנית נמתח"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "5251": {
+   "block": "M5251_E",
+   "desc": "מתקני משחק",
+   "fixed_mark": true,
+   "layer": "M5251",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "מתקני משחק"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "52511": {
+   "block": "M5251_P",
+   "desc": "פ.מתקני משחק",
+   "fixed_mark": false,
+   "layer": "M5251",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "פ.מתקני משחק"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "5257": {
+   "block": "M5257_E",
+   "desc": "מתקן אופניים",
+   "fixed_mark": true,
+   "layer": "M5257",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "מתקן אופניים"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "52570": {
+   "block": "M5257_P",
+   "desc": "מתקן אופניים",
+   "fixed_mark": false,
+   "layer": "M5257",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "מתקן אופניים"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "52571": {
+   "block": "M5257_S",
+   "desc": "מתקן אופניים",
+   "fixed_mark": true,
+   "layer": "M5257",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "מתקן אופניים"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "5258": {
+   "block": "M5258_E",
+   "desc": "תאורת רצפה",
+   "fixed_mark": true,
+   "layer": "M5258",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "תאורת רצפה"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "52580": {
+   "block": "M5258_P",
+   "desc": "פ.תאורת רצפה",
+   "fixed_mark": false,
+   "layer": "M5258",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "פ.תאורת רצפה"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "52581": {
+   "block": "M5258_S",
+   "desc": "תאורת רצפה נמתח",
+   "fixed_mark": true,
+   "layer": "M5258",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "תאורת רצפה נמתח"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "5270": {
+   "block": "M5270_E",
+   "desc": "תא דואר",
+   "fixed_mark": true,
+   "layer": "M5270",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "תא דואר"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "52700": {
+   "block": "M5270_P",
+   "desc": "פ.תא דואר",
+   "fixed_mark": false,
+   "layer": "M5270",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "פ.תא דואר"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "52701": {
+   "block": "M5270_S",
+   "desc": "תא דואר נמתח",
+   "fixed_mark": true,
+   "layer": "M5270",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "תא דואר נמתח"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "5280": {
+   "block": "M5280_E",
+   "desc": "אביזר עירוני כללי",
+   "fixed_mark": true,
+   "layer": "M5280",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "אביזר עירוני כללי"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "52800": {
+   "block": "M5280_P",
+   "desc": "פ.אביזר עירוני כללי",
+   "fixed_mark": false,
+   "layer": "M5280",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "פ.אביזר עירוני כללי"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "52801": {
+   "block": "M5280_S",
+   "desc": "א.עירוני כללי נמתח",
+   "fixed_mark": true,
+   "layer": "M5280",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "א.עירוני כללי נמתח"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "5301": {
+   "block": "M5301_P",
+   "desc": "קו דלק תת\"ק",
+   "fixed_mark": false,
+   "layer": "M5301",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "קו דלק תת\"ק"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "5302": {
+   "block": "M5302_P",
+   "desc": "קו דלק עילי",
+   "fixed_mark": false,
+   "layer": "M5302",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "קו דלק עילי"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "5303": {
+   "block": "M5303_E",
+   "desc": "מיכל דלק תת\"ק",
+   "fixed_mark": true,
+   "layer": "M5303",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "מיכל דלק תת\"ק"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "53030": {
+   "block": "M5303_P",
+   "desc": "פ.מיכל דלק תת\"ק",
+   "fixed_mark": false,
+   "layer": "M5303",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "פ.מיכל דלק תת\"ק"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "53031": {
+   "block": "M5303_S",
+   "desc": "מיכל דלק תת\"ק נמתח",
+   "fixed_mark": true,
+   "layer": "M5303",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "מיכל דלק תת\"ק נמתח"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "5304": {
+   "block": "M5304_E",
+   "desc": "מונה דלק",
+   "fixed_mark": true,
+   "layer": "M5304",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "מונה דלק"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "5305": {
+   "block": "M5305_E",
+   "desc": "שוחת דלק",
+   "fixed_mark": true,
+   "layer": "M5305",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "שוחת דלק"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "53050": {
+   "block": "M5305_P",
+   "desc": "פ.שוחת דלק",
+   "fixed_mark": false,
+   "layer": "M5305",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "פ.שוחת דלק"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "53051": {
+   "block": "M5305_S",
+   "desc": "שוחת דלק נמתח",
+   "fixed_mark": true,
+   "layer": "M5305",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "שוחת דלק נמתח"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "5310": {
+   "block": "M5310_P",
+   "desc": "שרוול דלק",
+   "fixed_mark": false,
+   "layer": "M5310",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "שרוול דלק"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "5311": {
+   "block": "M5311_E",
+   "desc": "עמוד סימון תת\"ק",
+   "fixed_mark": true,
+   "layer": "M5311",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "עמוד סימון תת\"ק"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "5315": {
+   "block": "M5315_E",
+   "desc": "מיכל דלק",
+   "fixed_mark": true,
+   "layer": "M5315",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "מיכל דלק"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "53150": {
+   "block": "M5315_S",
+   "desc": "מיכל דלק נמתח",
+   "fixed_mark": true,
+   "layer": "M5315",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "מיכל דלק נמתח"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "53155": {
+   "block": "M5315_P",
+   "desc": "פ.מיכל דלק",
+   "fixed_mark": false,
+   "layer": "M5315",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "פ.מיכל דלק"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "5350": {
+   "block": "M5350_E",
+   "desc": "אביזר כללי",
+   "fixed_mark": true,
+   "layer": "M5350",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "אביזר כללי"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "53500": {
+   "block": "M5350_P",
+   "desc": "פ.אביזר כללי",
+   "fixed_mark": false,
+   "layer": "M5350",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "פ.אביזר כללי"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "53501": {
+   "block": "M5350_S",
+   "desc": "אביזר כללי נמתח",
+   "fixed_mark": true,
+   "layer": "M5350",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "אביזר כללי נמתח"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "5351": {
+   "block": "M5351_E",
+   "desc": "גובה צנרת",
+   "fixed_mark": false,
+   "layer": "M5351",
+   "map": "NAME MARK * * OH 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "גובה צנרת"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "5401": {
+   "block": "M5401_P",
+   "desc": "קו חומס תת\"ק",
+   "fixed_mark": false,
+   "layer": "M5401",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "קו חומס תת\"ק"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "5402": {
+   "block": "M5402_P",
+   "desc": "קו חומס עילי",
+   "fixed_mark": false,
+   "layer": "M5402",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "קו חומס עילי"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "5403": {
+   "block": "M5403_E",
+   "desc": "מיכל חומס תת\"ק",
+   "fixed_mark": true,
+   "layer": "M5403",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "מיכל חומס תת\"ק"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "54030": {
+   "block": "M5403_P",
+   "desc": "פ.מיכל חומס תת\"ק",
+   "fixed_mark": false,
+   "layer": "M5403",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "פ.מיכל חומס תת\"ק"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "54031": {
+   "block": "M5403_S",
+   "desc": "מיכל חומס תת\"ק נמתח",
+   "fixed_mark": true,
+   "layer": "M5403",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "מיכל חומס תת\"ק נמתח"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "5404": {
+   "block": "M5404_E",
+   "desc": "מונה חומס",
+   "fixed_mark": true,
+   "layer": "M5404",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "מונה חומס"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "5405": {
+   "block": "M5405_E",
+   "desc": "שוחת חומס",
+   "fixed_mark": true,
+   "layer": "M5405",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "שוחת חומס"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "54050": {
+   "block": "M5405_P",
+   "desc": "פ.שוחת חומס",
+   "fixed_mark": false,
+   "layer": "M5405",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "פ.שוחת חומס"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "54051": {
+   "block": "M5405_S",
+   "desc": "שוחת חומס נמתח",
+   "fixed_mark": true,
+   "layer": "M5405",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "שוחת חומס נמתח"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "5410": {
+   "block": "M5410_P",
+   "desc": "שרוול חומ\"ס",
+   "fixed_mark": false,
+   "layer": "M5410",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "שרוול חומ\"ס"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "5411": {
+   "block": "M5411_E",
+   "desc": "עמוד סימון תת\"ק",
+   "fixed_mark": true,
+   "layer": "M5411",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "עמוד סימון תת\"ק"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "5412": {
+   "block": "M5412_E",
+   "desc": "מיכל חומ\"ס",
+   "fixed_mark": true,
+   "layer": "M5312",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "מיכל חומ\"ס"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "54120": {
+   "block": "M5412_S",
+   "desc": "מיכל חומ\"ס נמתח",
+   "fixed_mark": true,
+   "layer": "M5412",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "מיכל חומ\"ס נמתח"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "54122": {
+   "block": "M5412_P",
+   "desc": "פ.מיכל חומ\"ס",
+   "fixed_mark": false,
+   "layer": "M5412",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "פ.מיכל חומ\"ס"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "5450": {
+   "block": "M5450_E",
+   "desc": "אביזר כללי חומס",
+   "fixed_mark": true,
+   "layer": "M5450",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "אביזר כללי חומס"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "54500": {
+   "block": "M5450_P",
+   "desc": "פ.אביזר כללי חומס",
+   "fixed_mark": false,
+   "layer": "M5450",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "פ.אביזר כללי חומס"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "54501": {
+   "block": "M5450_S",
+   "desc": "א.כללי חומס נמתח",
+   "fixed_mark": true,
+   "layer": "M5450",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "א.כללי חומס נמתח"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "5451": {
+   "block": "M5451_E",
+   "desc": "גובה צנרת חומס",
+   "fixed_mark": false,
+   "layer": "M5451",
+   "map": "NAME MARK * * OH 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "גובה צנרת חומס"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "6221": {
+   "block": "M6221_E",
+   "desc": "שנאי",
+   "fixed_mark": true,
+   "layer": "M6221",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "שנאי"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "62210": {
+   "block": "M6221_P",
+   "desc": "פ.שנאי",
+   "fixed_mark": false,
+   "layer": "M6221",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "פ.שנאי"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "62211": {
+   "block": "M6221_S",
+   "desc": "שנאי נמתח",
+   "fixed_mark": true,
+   "layer": "M6221",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "שנאי נמתח"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "6241": {
+   "block": "M6241_E",
+   "desc": "ארון חשמל",
+   "fixed_mark": true,
+   "layer": "M6241",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "ארון חשמל"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "62410": {
+   "block": "M6241_P",
+   "desc": "פ.ארון חשמל",
+   "fixed_mark": false,
+   "layer": "M6241",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "פ.ארון חשמל"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "62411": {
+   "block": "M6241_S",
+   "desc": "ארון חשמל נמתח",
+   "fixed_mark": true,
+   "layer": "M6241",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "ארון חשמל נמתח"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "6251": {
+   "block": "M6251_E",
+   "desc": "ע.חשמל כללי",
+   "fixed_mark": true,
+   "layer": "M6251",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "ע.חשמל כללי"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "62510": {
+   "block": "M6251_P",
+   "desc": "פ.ע.חשמל כללי",
+   "fixed_mark": false,
+   "layer": "M6251",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "פ.ע.חשמל כללי"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "62511": {
+   "block": "M6251_S",
+   "desc": "ע.חשמל כללי נמתח",
+   "fixed_mark": true,
+   "layer": "M6251",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "ע.חשמל כללי נמתח"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "6252": {
+   "block": "M6252_E",
+   "desc": "ע.חשמל כללי",
+   "fixed_mark": true,
+   "layer": "M6252",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "ע.חשמל כללי"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "62520": {
+   "block": "M6252_P",
+   "desc": "פ.ע.חשמל כללי",
+   "fixed_mark": false,
+   "layer": "M6252",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "פ.ע.חשמל כללי"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "62521": {
+   "block": "M6252_S",
+   "desc": "ע.חשמל כללי נמתח",
+   "fixed_mark": true,
+   "layer": "M6252",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "ע.חשמל כללי נמתח"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "6255": {
+   "block": "M6255_P",
+   "desc": "שרוול חשמל",
+   "fixed_mark": false,
+   "layer": "M6255",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "שרוול חשמל"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "6331": {
+   "block": "M6331_E",
+   "desc": "ע.חשמל מתח נמוך",
+   "fixed_mark": true,
+   "layer": "M6331",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "ע.חשמל מתח נמוך"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "63310": {
+   "block": "M6331_P",
+   "desc": "פ.ע.חשמל מתח נמוך",
+   "fixed_mark": false,
+   "layer": "M6331",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "פ.ע.חשמל מתח נמוך"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "63311": {
+   "block": "M6331_S",
+   "desc": "ע.ח.מ נמוך נמתח",
+   "fixed_mark": true,
+   "layer": "M6331",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "ע.ח.מ נמוך נמתח"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "6332": {
+   "block": "M6332_E",
+   "desc": "ע.חשמל מתח נמוך",
+   "fixed_mark": true,
+   "layer": "M6332",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "ע.חשמל מתח נמוך"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "63320": {
+   "block": "M6332_P",
+   "desc": "פ.ע.חשמל מתח נמוך",
+   "fixed_mark": false,
+   "layer": "M6332",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "פ.ע.חשמל מתח נמוך"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "63321": {
+   "block": "M6332_S",
+   "desc": "ע.ח.מ נמוך נמתח",
+   "fixed_mark": true,
+   "layer": "M6332",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "ע.ח.מ נמוך נמתח"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "6351": {
+   "block": "M6351_E",
+   "desc": "ע.חשמל מתח גבוה",
+   "fixed_mark": true,
+   "layer": "M6351",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "ע.חשמל מתח גבוה"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "63510": {
+   "block": "M6351_P",
+   "desc": "פ.ע.חשמל מתח גבוה",
+   "fixed_mark": false,
+   "layer": "M6351",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "פ.ע.חשמל מתח גבוה"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "63511": {
+   "block": "M6351_S",
+   "desc": "ע.ח.מ גבוה נמתח",
+   "fixed_mark": true,
+   "layer": "M6351",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "ע.ח.מ גבוה נמתח"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "6352": {
+   "block": "M6352_E",
+   "desc": "ע.חשמל מתח גבוה",
+   "fixed_mark": true,
+   "layer": "M6352",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "ע.חשמל מתח גבוה"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "63520": {
+   "block": "M6352_P",
+   "desc": "פ.ע.חשמל מתח גבוה",
+   "fixed_mark": false,
+   "layer": "M6352",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "פ.ע.חשמל מתח גבוה"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "63521": {
+   "block": "M6352_S",
+   "desc": "ע.ח.מ גבוה נמתח",
+   "fixed_mark": true,
+   "layer": "M6352",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "ע.ח.מ גבוה נמתח"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "6391": {
+   "block": "M6391_E",
+   "desc": "ע.חשמל מתח עליון",
+   "fixed_mark": true,
+   "layer": "M6391",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "ע.חשמל מתח עליון"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "63910": {
+   "block": "M6391_P",
+   "desc": "פ.ע.חשמל מתח עליון",
+   "fixed_mark": false,
+   "layer": "M6391",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "פ.ע.חשמל מתח עליון"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "63911": {
+   "block": "M6391_S",
+   "desc": "ע.ח.מ עליון נמתח",
+   "fixed_mark": true,
+   "layer": "M6391",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "ע.ח.מ עליון נמתח"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "6392": {
+   "block": "M6392_E",
+   "desc": "ע.חשמל מתח עליון",
+   "fixed_mark": true,
+   "layer": "M6392",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "ע.חשמל מתח עליון"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "63920": {
+   "block": "M6392_P",
+   "desc": "פ.ע.חשמל מתח עליון",
+   "fixed_mark": false,
+   "layer": "M6392",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "פ.ע.חשמל מתח עליון"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "63921": {
+   "block": "M6392_S",
+   "desc": "ע.ח.מ עליון נמתח",
+   "fixed_mark": true,
+   "layer": "M6392",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "ע.ח.מ עליון נמתח"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "6393": {
+   "block": "M6393_E",
+   "desc": "עמדת טעינה לרכב חשמלי",
+   "fixed_mark": true,
+   "layer": "M6393",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "עמדת טעינה לרכב חשמלי"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "63930": {
+   "block": "M6393_P",
+   "desc": "פ.עמדת טעינה לרכב חשמלי",
+   "fixed_mark": false,
+   "layer": "M6393",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "פ.עמדת טעינה לרכב חשמלי"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "63931": {
+   "block": "M6393_S",
+   "desc": "עמדת טעינה לרכב חשמלי נמתח",
+   "fixed_mark": true,
+   "layer": "M6393",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "עמדת טעינה לרכב חשמלי נמתח"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "6395": {
+   "block": "M6395_E",
+   "desc": "תחום לוחות סולריים על מבנים",
+   "fixed_mark": true,
+   "layer": "M6395",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "תחום לוחות סולריים על מבנים"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "63950": {
+   "block": "M6395_P",
+   "desc": "פ.תחום לוחות סולריים על מבנים",
+   "fixed_mark": false,
+   "layer": "M6395",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "פ.תחום לוחות סולריים על מבנים"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "63951": {
+   "block": "M6395_S",
+   "desc": "תחום לוחות סולריים על מבנים",
+   "fixed_mark": true,
+   "layer": "M6395",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "תחום לוחות סולריים על מבנים"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "6702": {
+   "block": "M6702_E",
+   "desc": "שוחת חשמל",
+   "fixed_mark": true,
+   "layer": "M6702",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "שוחת חשמל"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "67020": {
+   "block": "M6702_P",
+   "desc": "פ.שוחת חשמל",
+   "fixed_mark": false,
+   "layer": "M6702",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "פ.שוחת חשמל"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "67021": {
+   "block": "M6702_S",
+   "desc": "שוחת חשמל נמתח",
+   "fixed_mark": true,
+   "layer": "M6702",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "שוחת חשמל נמתח"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "6703": {
+   "block": "M6703_E",
+   "desc": "שוחת חשמל עיגול",
+   "fixed_mark": true,
+   "layer": "M6703",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "שוחת חשמל עיגול"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "67030": {
+   "block": "M6703_S",
+   "desc": "שוחת חשמל עיגול נמתח",
+   "fixed_mark": true,
+   "layer": "M6703",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "שוחת חשמל עיגול נמתח"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "67033": {
+   "block": "M6703_P",
+   "desc": "פ.שוחת חשמל עיגול",
+   "fixed_mark": false,
+   "layer": "M6703",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "פ.שוחת חשמל עיגול"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "6850": {
+   "block": "M6850_E",
+   "desc": "אביזר חשמל כללי",
+   "fixed_mark": true,
+   "layer": "M6850",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "אביזר חשמל כללי"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "68500": {
+   "block": "M6850_P",
+   "desc": "פ.אביזר חשמל כללי",
+   "fixed_mark": false,
+   "layer": "M6850",
+   "map": "NAME MARK * * HEIGHT 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "פ.אביזר חשמל כללי"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "68501": {
+   "block": "M6850_S",
+   "desc": "א.חשמל כללי נמתח",
+   "fixed_mark": true,
+   "layer": "M6850",
+   "map": "NAME MARK * * HEIGHT 1",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "א.חשמל כללי נמתח"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  },
+  "6851": {
+   "block": "M6851_E",
+   "desc": "גובה כבל",
+   "fixed_mark": false,
+   "layer": "M6851",
+   "map": "NAME MARK * * OH 0",
+   "mark_bytes": [],
+   "mark_visible": null,
+   "names": [
+    "גובה כבל"
+   ],
+   "seen": 0,
+   "sources": [
+    "ini"
+   ]
+  }
+ },
+ "meta": {
+  "ini_codes": 400,
+  "ini_root": "discovered at build time"
+ }
+}

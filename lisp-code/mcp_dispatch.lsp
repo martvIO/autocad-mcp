@@ -429,10 +429,158 @@
     ((= cmd-name "mappit-match-point")
      (mcp-cmd-mappit-match-point params-json))
 
+    ;; --- MapPit command layer (trcli) ---
+    ((= cmd-name "trcli-run")
+     (mcp-cmd-trcli-run params-json))
+
+    ((= cmd-name "trcli-command")
+     (mcp-cmd-trcli-command params-json))
+
+    ((= cmd-name "trcli-with-inputs")
+     (mcp-cmd-trcli-with-inputs params-json))
+
+    ((= cmd-name "trcli-with-file")
+     (mcp-cmd-trcli-with-file params-json))
+
+    ((= cmd-name "trcli-apply-template")
+     (mcp-cmd-trcli-apply-template params-json))
+
     ;; --- Unknown ---
     (t (cons nil (strcat "Unknown command: " cmd-name)))
   )
 )
+
+;; -----------------------------------------------------------------------
+;; MapPit command layer (trcli)
+;; -----------------------------------------------------------------------
+;; Arguments arrive as a JSON array string and are turned into real LISP
+;; values here: numbers, strings, booleans, and NESTED ARRAYS -- the last of
+;; those matters, because [1.0,2.0] has to become the point list (1.0 2.0)
+;; that the prompt runners and geometry calls expect.
+;;
+;; A tiny reader is used rather than a general JSON parser: the payloads are
+;; produced by our own Python side, so they are always well-formed arrays of
+;; scalars and arrays, and (read) already handles LISP-shaped tokens.
+
+(defun mcp-trcli-json-args (s / i n c out cur depth tok instr)
+  ;; Convert a JSON array string into a LISP list.
+  (if (or (not s) (= (mcp-trim s) "")) nil
+    (progn
+      (setq s (mcp-trim s))
+      ;; strip the outer brackets
+      (if (and (> (strlen s) 1) (= (substr s 1 1) "["))
+        (setq s (substr s 2 (- (strlen s) 2))))
+      (mcp-trcli-split-args s))))
+
+(defun mcp-trim (s / n i)
+  (if (not s) ""
+    (progn
+      (setq n (strlen s))
+      (while (and (> n 0) (member (substr s n 1) '(" " "\t" "\r" "\n"))) (setq n (1- n)))
+      (setq s (substr s 1 n) i 1 n (strlen s))
+      (while (and (<= i n) (member (substr s i 1) '(" " "\t" "\r" "\n"))) (setq i (1+ i)))
+      (substr s i))))
+
+;; Split a JSON array body on top-level commas, honouring nesting and strings.
+(defun mcp-trcli-split-args (s / i n c cur depth instr esc out)
+  (setq i 1 n (strlen s) cur "" depth 0 instr nil esc nil out nil)
+  (while (<= i n)
+    (setq c (substr s i 1))
+    (cond
+      (esc (setq cur (strcat cur c) esc nil))
+      ((and instr (= c "\\")) (setq cur (strcat cur c) esc t))
+      ((= c "\"") (setq instr (not instr) cur (strcat cur c)))
+      (instr (setq cur (strcat cur c)))
+      ((= c "[") (setq depth (1+ depth) cur (strcat cur c)))
+      ((= c "]") (setq depth (1- depth) cur (strcat cur c)))
+      ((and (= c ",") (= depth 0))
+       (setq out (cons (mcp-trcli-json-val (mcp-trim cur)) out) cur ""))
+      (t (setq cur (strcat cur c))))
+    (setq i (1+ i)))
+  (if (/= (mcp-trim cur) "")
+    (setq out (cons (mcp-trcli-json-val (mcp-trim cur)) out)))
+  (reverse out))
+
+;; One JSON scalar / nested array -> a LISP value.
+(defun mcp-trcli-json-val (v / inner)
+  (cond
+    ((= v "") nil)
+    ((= v "null") nil)
+    ((= v "true") T)
+    ((= v "false") nil)
+    ;; nested array -> LISP list (point lists arrive this way)
+    ((= (substr v 1 1) "[")
+     (mcp-trcli-split-args (substr v 2 (- (strlen v) 2))))
+    ;; quoted string -> strip quotes, unescape \" and backslash
+    ((= (substr v 1 1) "\"")
+     (mcp-trcli-unescape (substr v 2 (- (strlen v) 2))))
+    ;; number (or anything else) -> let the LISP reader decide
+    (t (read v))))
+
+(defun mcp-trcli-unescape (s / i n c out esc)
+  (setq i 1 n (strlen s) out "" esc nil)
+  (while (<= i n)
+    (setq c (substr s i 1))
+    (cond
+      (esc (setq out (strcat out c) esc nil))
+      ((= c "\\") (setq esc t))
+      (t (setq out (strcat out c))))
+    (setq i (1+ i)))
+  out)
+
+;; Apply a tr-cli function by name to a list of already-converted args.
+(defun mcp-trcli-apply (fname args / f r)
+  (cond
+    ((not (mcp-mappit-ensure))
+     (cons nil "MapPit tr_cli library not available"))
+    ((not (setq f (mpc:as-fn fname)))
+     (cons nil (strcat fname " is not a defined tr-cli function")))
+    (t
+     (setq r (vl-catch-all-apply f args))
+     (if (vl-catch-all-error-p r)
+       (cons nil (strcat "LISP error: " (vl-catch-all-error-message r)))
+       (mcp-mappit-wrap r)))))
+
+(defun mcp-cmd-trcli-run (params / name args)
+  (setq name (mcp-json-get-string params "name")
+        args (mcp-trcli-json-args (mcp-json-get-string params "args")))
+  (if (not name)
+    (cons nil "name parameter required")
+    (mcp-trcli-apply name args)))
+
+(defun mcp-cmd-trcli-command (params / toks)
+  (setq toks (mcp-trcli-json-args (mcp-json-get-string params "tokens")))
+  (cond
+    ((not toks) (cons nil "tokens parameter required"))
+    ((not (mcp-mappit-ensure)) (cons nil "MapPit tr_cli library not available"))
+    (t (mcp-mappit-wrap (tr-cli-command toks)))))
+
+(defun mcp-cmd-trcli-with-inputs (params / name answers)
+  (setq name    (mcp-json-get-string params "name")
+        answers (mcp-trcli-json-args (mcp-json-get-string params "answers")))
+  (cond
+    ((not name) (cons nil "name parameter required"))
+    ((not (mcp-mappit-ensure)) (cons nil "MapPit tr_cli library not available"))
+    (t (mcp-mappit-wrap (tr-cli-with-inputs name answers)))))
+
+(defun mcp-cmd-trcli-with-file (params / name paths)
+  (setq name  (mcp-json-get-string params "name")
+        paths (mcp-trcli-json-args (mcp-json-get-string params "paths")))
+  (cond
+    ((not name) (cons nil "name parameter required"))
+    ((not paths) (cons nil "paths parameter required"))
+    ((not (mcp-mappit-ensure)) (cons nil "MapPit tr_cli library not available"))
+    (t (mcp-mappit-wrap (tr-cli-with-file name paths)))))
+
+;; args = (pointname code mapping markbytes markvisible)
+(defun mcp-cmd-trcli-apply-template (params / a)
+  (setq a (mcp-trcli-json-args (mcp-json-get-string params "args")))
+  (cond
+    ((< (length a) 2) (cons nil "args must be [name, code, map, markbytes, markvisible]"))
+    ((not (mcp-mappit-ensure)) (cons nil "MapPit tr_cli library not available"))
+    (t (mcp-mappit-wrap
+         (tr-cli-apply-template (nth 0 a) (nth 1 a) (nth 2 a)
+                                (nth 3 a) (nth 4 a))))))
 
 ;; -----------------------------------------------------------------------
 ;; MapPit survey point commands
