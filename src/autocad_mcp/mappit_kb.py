@@ -135,6 +135,36 @@ def parse_ini_sections(path: str | Path) -> dict[str, dict[str, bytes]]:
     return out
 
 
+def list_code_systems(mappit_root: str | Path) -> dict[str, Path]:
+    """Every installed code system -> its point-code table.
+
+    MapPit ships several parallel systems (HANIT, the legacy TRA_SYS, 827-TA,
+    MED2) and an office genuinely uses more than one: a drawing built on the
+    legacy system carries TRP0670 blocks and 5-slot mappings, while a HANIT
+    drawing carries M2801_E and "* *" mappings. The same NUMBER means
+    different things in each, so the KB has to know which system it is
+    talking about -- keys are "SYSTEM:code".
+    """
+    root = Path(mappit_root)
+    found: dict[str, Path] = {}
+    for manifest in sorted(root.glob("*/*.ini")) + sorted(root.glob("*/*.INI")):
+        if manifest.parent == root:
+            continue
+        try:
+            sections = parse_ini_sections(manifest)
+        except OSError:
+            continue
+        pcod = sections.get("INI", {}).get("PCOD")
+        if not pcod:
+            continue
+        p = Path(pcod.decode("latin-1").strip())
+        if not p.is_absolute():
+            p = root / p
+        if p.exists() and p.suffix.lower() == ".ini":
+            found[manifest.parent.name.upper()] = p
+    return found
+
+
 def resolve_code_table(mappit_root: str | Path) -> Path | None:
     """TR_CFG.INI [GENERAL] SYSTEM -> manifest [INI] PCOD -> the point table."""
     root = Path(mappit_root)
@@ -158,16 +188,20 @@ def resolve_code_table(mappit_root: str | Path) -> Path | None:
     return p if p.exists() else None
 
 
-def build_baseline(mappit_root: str | Path) -> dict:
-    """One KB entry per code in the active point-code table.
+def build_baseline(mappit_root: str | Path, system: str | None = None,
+                   table: Path | None = None) -> dict:
+    """One KB entry per code in a point-code table, keyed "SYSTEM:code".
 
     Section [0] is skipped: it is the table's DEFAULT entry (a verbatim copy of
     [1502]), not a real code -- taking it would make every default-shaped point
     report as code 0.
     """
-    table = resolve_code_table(mappit_root)
+    if table is None:
+        table = resolve_code_table(mappit_root)
+        system = system or "ACTIVE"
     if not table:
         return {}
+    system = (system or "ACTIVE").upper()
     codes: dict[str, dict] = {}
     for sec, keys in parse_ini_sections(table).items():
         if sec == "0" or not sec.isdigit():
@@ -189,7 +223,9 @@ def build_baseline(mappit_root: str | Path) -> dict:
             if hc.upper() == "NONE"
             else None
         )
-        codes[sec] = {
+        codes[f"{system}:{sec}"] = {
+            "system": system,
+            "code": int(sec),
             "desc": desc,
             "names": [desc] if desc else [],
             "block": blk.decode("latin-1").strip(),
@@ -235,8 +271,25 @@ class KnowledgeBase:
 
     # -- building
     def seed_from_ini(self, mappit_root: str | Path) -> int:
-        """Add INI-derived entries. Never overwrites drawing-learned fields."""
-        base = build_baseline(mappit_root)
+        """Seed from EVERY installed code system. Never overwrites learned data.
+
+        All systems, not just the active one: the office's older drawings are
+        built on the legacy system while new ones are HANIT, and a name like
+        כוך exists in one and not the other.
+        """
+        systems = list_code_systems(mappit_root)
+        base: dict = {}
+        for sysname, table in systems.items():
+            base.update(build_baseline(mappit_root, sysname, table))
+        if not base:
+            base = build_baseline(mappit_root)
+        self.data["meta"]["systems"] = sorted(systems)
+        active_table = resolve_code_table(mappit_root)
+        if active_table:
+            for sysname, table in systems.items():
+                if Path(table) == Path(active_table):
+                    self.data["meta"]["active_system"] = sysname
+                    break
         added = 0
         for code, entry in base.items():
             cur = self.codes.get(code)
@@ -244,8 +297,8 @@ class KnowledgeBase:
                 self.codes[code] = entry
                 added += 1
             else:
-                for k in ("desc", "block", "layer", "fixed_mark"):
-                    cur.setdefault(k, entry[k])
+                for k in ("desc", "block", "layer", "fixed_mark", "system", "code"):
+                    cur.setdefault(k, entry.get(k))
                 if not cur.get("map"):
                     cur["map"] = entry["map"]
                 for n in entry["names"]:
@@ -268,6 +321,22 @@ class KnowledgeBase:
             code = str(p.get("code"))
             if not code or code == "None":
                 continue
+            # Which system does this point belong to? The block name says so:
+            # the KB already knows every system's blocks, so match on that
+            # rather than assuming the currently-active system -- old drawings
+            # are routinely built on a different one.
+            blk = (p.get("block") or "").upper()
+            key = None
+            for k, e in self.codes.items():
+                if str(e.get("code")) == code and (e.get("block") or "").upper() == blk:
+                    key = k
+                    break
+            if key is None:
+                sysname = (p.get("system")
+                           or self.data.get("meta", {}).get("active_system")
+                           or "ACTIVE")
+                key = f"{sysname}:{code}"
+            code = key
             entry = self.codes.setdefault(
                 code,
                 {"desc": "", "names": [], "block": p.get("block", ""),
@@ -275,7 +344,9 @@ class KnowledgeBase:
                  "mark_visible": None, "fixed_mark": None, "seen": 0,
                  "sources": []},
             )
-            if not entry.get("desc") and code not in ("0",):
+            entry.setdefault("code", int(str(key).split(":")[-1]))
+            entry.setdefault("system", str(key).split(":")[0])
+            if not entry.get("desc") and not str(key).endswith(":0"):
                 report["anomalies"].append(
                     f"code {code} seen in a drawing but absent from the code table"
                 )
@@ -325,7 +396,20 @@ class KnowledgeBase:
             elif any(kind in n or n in kind for n in names):
                 partial.append((code, e))
         hits = exact or partial
-        return sorted(hits, key=lambda ce: -ce[1].get("seen", 0))
+        # Rank by what the office demonstrably does, not by table order:
+        # exemplars seen in real drawings first, then the active code system,
+        # then everything else. Ties keep the more-seen entry ahead.
+        active = (self.data.get("meta", {}).get("active_system") or "").upper()
+
+        def rank(ce):
+            _k, e = ce
+            return (
+                0 if e.get("seen", 0) else 1,
+                0 if (active and (e.get("system") or "").upper() == active) else 1,
+                -e.get("seen", 0),
+            )
+
+        return sorted(hits, key=rank)
 
     def add_alias(self, code: str, alias: str) -> bool:
         e = self.codes.get(str(code))
