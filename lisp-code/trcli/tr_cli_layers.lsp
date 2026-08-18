@@ -727,16 +727,7 @@
 ;;; update the parent INSERT as well.
 
 ;;; Split on a separator char, dropping empty tokens.
-(defun mpc:split (s ch / out cur i c)
-  (setq out nil cur "" i 1)
-  (while (<= i (strlen s))
-    (setq c (substr s i 1))
-    (if (= c ch)
-      (progn (if (/= cur "") (setq out (cons cur out))) (setq cur ""))
-      (setq cur (strcat cur c)))
-    (setq i (1+ i)))
-  (if (/= cur "") (setq out (cons cur out)))
-  (reverse out))
+;;; (mpc:split moved to tr_cli_core.lsp -- generic helper needed at core load time.)
 
 ;;; A string as its ASCII byte codes: "(234 229 235)". The ONLY safe way to
 ;;; report Hebrew attribute values -- raw bytes >126 through the JSON bridge

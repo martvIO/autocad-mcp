@@ -263,7 +263,16 @@
 ;;; So every guarded call also writes its result to a file. After a timeout,
 ;;; (tr-cli-last) retrieves it in a call that always returns instantly.
 
-(setq *MPC-LAST-FILE* "C:/temp/tr_cli_last.txt")
+;;; Written to the user's TEMP so the library needs no fixed drive path.
+;;;
+;;; The separator is built with (chr 92), never a backslash literal: AutoLISP
+;;; reads backslash-t inside a string as a TAB, so the obvious spelling
+;;; silently produced ...\Temp<TAB>r_cli_last.txt -- and a raw tab in a
+;;; returned string is invalid JSON, which kills the bridge with a timeout
+;;; that looks exactly like AutoCAD hanging. (chr 92) cannot be misread.
+(setq *MPC-LAST-FILE*
+      (strcat (cond ((getenv "TEMP")) ((getenv "TMP")) ("C:"))
+              (chr 92) "tr_cli_last.txt"))
 
 (defun mpc:write-last (s / fp)
   (if (setq fp (open *MPC-LAST-FILE* "w"))
@@ -309,7 +318,69 @@
 ;;; section+key -- there is no way to point it at an arbitrary file, so it
 ;;; cannot read the code tables. Hence this reader.
 
-(setq *MPC-MAPPIT-ROOT* "C:\\MapPit2025\\")
+;;; --------------------------------------------------------------------------
+;;; Finding the MapPit installation
+;;; --------------------------------------------------------------------------
+;;; Discovered, never assumed: this library ships in a git repo that has to work
+;;; on any machine where MapPit is installed, at whatever path the installer
+;;; chose. Three sources, best first:
+;;;
+;;;   1. (findfile "TR_CFG.INI") -- MapPit's own folder is on AutoCAD's support
+;;;      search path (that is how the vendor's own startup chain finds its
+;;;      files), so this resolves the real root on any correct installation.
+;;;   2. TRUSTEDPATHS -- also lists the MapPit folders; scan it for the entry
+;;;      whose TR_CFG.INI exists.
+;;;   3. C:\MapPit2025\ -- last-resort default so an odd setup still limps.
+;;;
+;;; Cached after the first successful lookup. (tr-cli-set-mappit-root) forces
+;;; a specific root if a machine ever needs it.
+
+(setq *MPC-MAPPIT-ROOT* nil)
+
+;;; Split on a separator char, dropping empty tokens.
+(defun mpc:split (s ch / out cur i c)
+  (setq out nil cur "" i 1)
+  (while (<= i (strlen s))
+    (setq c (substr s i 1))
+    (if (= c ch)
+      (progn (if (/= cur "") (setq out (cons cur out))) (setq cur ""))
+      (setq cur (strcat cur c)))
+    (setq i (1+ i)))
+  (if (/= cur "") (setq out (cons cur out)))
+  (reverse out))
+
+;;; Directory part of a full path, trailing backslash kept.
+(defun mpc:dir-of (p / i last)
+  (if (not p)
+    nil
+    (progn
+      (setq i 1 last 0)
+      (while (<= i (strlen p))
+        (if (member (substr p i 1) '("\\" "/")) (setq last i))
+        (setq i (1+ i)))
+      (if (> last 0) (substr p 1 last) nil))))
+
+(defun mpc:mappit-root ( / p found)
+  (cond
+    (*MPC-MAPPIT-ROOT*)
+    ;; 1. support search path
+    ((setq p (findfile "TR_CFG.INI"))
+     (setq *MPC-MAPPIT-ROOT* (mpc:dir-of p)))
+    ;; 2. TRUSTEDPATHS
+    ((progn
+       (foreach d (mpc:split (cond ((getvar "TRUSTEDPATHS")) ("")) ";")
+         (if (and (not found) (findfile (strcat (mpc:trim d) "\\TR_CFG.INI")))
+           (setq found (strcat (mpc:trim d) "\\"))))
+       found)
+     (setq *MPC-MAPPIT-ROOT* found))
+    ;; 3. default
+    (t (setq *MPC-MAPPIT-ROOT* "C:\\MapPit2025\\"))))
+
+;;; Pin the root explicitly (returns it).
+(defun tr-cli-set-mappit-root (dir)
+  (setq *MPC-MAPPIT-ROOT*
+        (if (member (substr dir (strlen dir) 1) '("\\" "/")) dir (strcat dir "\\")))
+  (strcat "OK mappit-root=" (mpc:safe *MPC-MAPPIT-ROOT*)))
 
 ;;; Strip leading/trailing blanks and CR.
 (defun mpc:trim (s / i n)
@@ -350,11 +421,11 @@
   (cond
     ((not p) nil)
     ((or (vl-string-search ":" p) (= (substr p 1 1) "\\") (= (substr p 1 1) "/")) p)
-    (t (strcat *MPC-MAPPIT-ROOT* p))))
+    (t (strcat (mpc:mappit-root) p))))
 
 ;;; The active system manifest, e.g. C:\MAPPIT2025\HANIT\MAPI_HANIT.INI
 (defun mpc:system-ini ()
-  (mpc:abs-path (mpc:ini-value (strcat *MPC-MAPPIT-ROOT* "TR_CFG.INI") "GENERAL" "SYSTEM")))
+  (mpc:abs-path (mpc:ini-value (strcat (mpc:mappit-root) "TR_CFG.INI") "GENERAL" "SYSTEM")))
 
 ;;; A table from the active system: "PCOD" points, "LCOD" lines, "ANOT"
 ;;; annotations, "PROTO" layer prototypes.

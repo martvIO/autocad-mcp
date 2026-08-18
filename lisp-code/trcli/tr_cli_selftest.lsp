@@ -162,6 +162,21 @@
                      "no PCOD table"))
         (mpc:t-add "map-derive" 'skip "mpc:map-string not loaded"))
 
+      ;; 9c2. Module-level strings must be transport-clean. *MPC-LAST-FILE* is
+      ;;      returned by tr-cli-last and built at load time from an env var, so
+      ;;      a stray control character there is invisible in the source and
+      ;;      kills the bridge with a timeout that looks like a hang. That is
+      ;;      exactly what happened once: a "\t" escape in the path literal
+      ;;      produced ...\Temp<TAB>r_cli_last.txt. Checked as bytes, because
+      ;;      the character itself cannot be safely echoed.
+      (setq s "" probe nil)
+      (foreach ch '(9 10 13)
+        (if (vl-string-search (chr ch) *MPC-LAST-FILE*) (setq s (strcat s (itoa ch) " "))))
+      (mpc:t-add "paths-transport-clean" (= s "")
+                 (if (= s "")
+                   (mpc:safe-n (mpc:bytes *MPC-LAST-FILE*) 120)
+                   (strcat "control chars in *MPC-LAST-FILE*: " s)))
+
       ;; 9d. Byte-list reporting -- the only transport-safe form for Hebrew
       ;;     attribute values.
       (if (type mpc:bytes)
