@@ -1,0 +1,9 @@
+C:\Users\user\temp\autocad-mcp\CLAUDE.md
+C:\Users\user\temp\autocad-mcp\README.md
+C:\Users\user\temp\autocad-mcp\lisp-code\trcli\MAPPIT_COMMANDS.md
+C:\Users\user\temp\autocad-mcp\lisp-code\trcli\MAPPIT_DEPLOYMENT.md
+C:\Users\user\temp\autocad-mcp\lisp-code\trcli\MAPPIT_DRIVER_GUIDE.md
+C:\Users\user\temp\autocad-mcp\lisp-code\trcli\MAPPIT_HEADLESS_CALLS.md
+C:\Users\user\temp\autocad-mcp\lisp-code\trcli\MAPPIT_LEARNING.md
+C:\Users\user\temp\autocad-mcp\lisp-code\trcli\MAPPIT_POINT_RECODING.md
+C:\Users\user\temp\autocad-mcp\lisp-code\trcli\README_MOVED.md
